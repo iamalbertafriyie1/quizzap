@@ -1,0 +1,118 @@
+// One-off maintenance script: wipes all quiz attempts and deletes every
+// Appwrite user carrying the "admin" label, so you can recreate admin
+// accounts from scratch.
+//
+// Leaves quizzes and questions (and their is_published/is_paused flags)
+// completely untouched — only the `attempts` collection and admin-labelled
+// users are affected.
+//
+// Usage:
+//   npm run reset-fresh            -- dry run (lists what WOULD be deleted)
+//   npm run reset-fresh -- --yes    -- actually deletes
+//
+// Requires the same .env.local as the rest of the app (APPWRITE_ENDPOINT,
+// APPWRITE_PROJECT_ID, APPWRITE_DATABASE_ID, APPWRITE_API_KEY). The API key
+// must have scopes: databases.read, databases.write, users.read, users.write.
+
+import { Client, Databases, Users, Query } from "node-appwrite";
+
+const DATABASE_ID = process.env.APPWRITE_DATABASE_ID ?? "main";
+const ATTEMPTS_COLLECTION = "attempts";
+const DRY_RUN = !process.argv.includes("--yes");
+
+function getClient(): Client {
+  const endpoint = process.env.APPWRITE_ENDPOINT;
+  const project = process.env.APPWRITE_PROJECT_ID;
+  const key = process.env.APPWRITE_API_KEY;
+  if (!endpoint || !project || !key) {
+    throw new Error(
+      "Missing APPWRITE_ENDPOINT / APPWRITE_PROJECT_ID / APPWRITE_API_KEY in .env.local",
+    );
+  }
+  return new Client().setEndpoint(endpoint).setProject(project).setKey(key);
+}
+
+async function wipeAttempts(db: Databases) {
+  console.log("\n--- Attempts ---");
+  let deleted = 0;
+  let page = await db.listDocuments(DATABASE_ID, ATTEMPTS_COLLECTION, [
+    Query.limit(100),
+  ]);
+
+  if (page.total === 0) {
+    console.log("No attempts found — already clean.");
+    return;
+  }
+
+  while (page.documents.length > 0) {
+    for (const doc of page.documents) {
+      if (DRY_RUN) {
+        console.log(
+          `[dry run] would delete attempt ${doc.$id} (quiz_id=${(doc as any).quiz_id}, student=${(doc as any).student_email})`,
+        );
+      } else {
+        await db.deleteDocument(DATABASE_ID, ATTEMPTS_COLLECTION, doc.$id);
+        deleted++;
+      }
+    }
+    page = await db.listDocuments(DATABASE_ID, ATTEMPTS_COLLECTION, [
+      Query.limit(100),
+    ]);
+  }
+
+  console.log(
+    DRY_RUN
+      ? `[dry run] ${deleted === 0 ? "would delete all listed attempts above" : ""}`
+      : `Deleted ${deleted} attempt(s).`,
+  );
+}
+
+async function wipeAdmins(users: Users) {
+  console.log("\n--- Admin users ---");
+  const page = await users.list([Query.limit(100)]);
+  const admins = page.users.filter((u) =>
+    Array.isArray(u.labels) && u.labels.includes("admin"),
+  );
+
+  if (admins.length === 0) {
+    console.log("No admin-labelled users found.");
+    return;
+  }
+
+  for (const admin of admins) {
+    if (DRY_RUN) {
+      console.log(
+        `[dry run] would delete admin user ${admin.$id} (${admin.email})`,
+      );
+    } else {
+      await users.delete(admin.$id);
+      console.log(`Deleted admin user ${admin.$id} (${admin.email}).`);
+    }
+  }
+}
+
+async function main() {
+  console.log(
+    DRY_RUN
+      ? "DRY RUN — nothing will be deleted. Re-run with --yes to actually apply."
+      : "LIVE RUN — deleting for real.",
+  );
+
+  const client = getClient();
+  const db = new Databases(client);
+  const users = new Users(client);
+
+  await wipeAttempts(db);
+  await wipeAdmins(users);
+
+  console.log(
+    DRY_RUN
+      ? "\nDry run complete. Review the list above, then run with --yes to apply."
+      : "\nDone. Create a new admin user in the Appwrite console (or via the Users API) and give it the 'admin' label before logging in again.",
+  );
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

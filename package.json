@@ -9,7 +9,8 @@
     "typecheck": "tsc --noEmit",
     "import-questions": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/import-questions.ts dotenv_config_path=.env.local",
     "seed-quiz": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/seed-quiz.ts dotenv_config_path=.env.local",
-    "smoke-test": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/smoke-test-v2.ts dotenv_config_path=.env.local"
+    "smoke-test": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/smoke-test-v2.ts dotenv_config_path=.env.local",
+    "reset-fresh": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/reset-fresh.ts dotenv_config_path=.env.local"
   },
   "dependencies": {
     "next": "^16.5.0",
