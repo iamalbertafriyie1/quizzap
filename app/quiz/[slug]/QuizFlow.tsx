@@ -373,7 +373,7 @@ export default function QuizFlow({ quiz, availability }: QuizFlowProps) {
         <div className="container quiz-layout">
           <div className="quiz-sidebar">
             <p className="quiz-meta">
-              {quiz.title} — {answeredIndexes.length}/{questions.length}{" "}
+              {quiz.title}: {answeredIndexes.length}/{questions.length}{" "}
               answered
             </p>
             <p className="quiz-meta quiz-meta-page">

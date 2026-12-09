@@ -32,7 +32,7 @@ export default async function QuizQuestionsPage({
       </nav>
 
       <div className="admin-page-header">
-        <h1>Questions — {quiz.title}</h1>
+        <h1>Questions for {quiz.title}</h1>
         <div className="admin-page-actions">
           <Link className="btn btn-secondary" href={`/admin/quizzes/${quiz.$id}`}>
             Back to quiz

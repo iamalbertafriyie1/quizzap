@@ -144,7 +144,7 @@ export default function EditQuizForm({ quiz }: EditQuizFormProps) {
           checked={isPaused}
           onChange={(e) => setIsPaused(e.target.checked)}
         />
-        Paused — temporarily blocks attempts without un-publishing
+        Paused, which temporarily blocks attempts without un-publishing
       </label>
       <div className="question-form-actions">
         <button className="btn btn-primary" type="submit" disabled={submitting}>

@@ -95,7 +95,7 @@ export default function QuestionsManager({
         setQuestions([...listData.questions].sort((a, b) => a.order - b.order));
       }
     } catch {
-      setImportError("Couldn't read that file — is it valid JSON?");
+      setImportError("Couldn't read that file. Is it valid JSON?");
     } finally {
       setImporting(false);
       if (fileInputRef.current) fileInputRef.current.value = "";
@@ -133,7 +133,7 @@ export default function QuestionsManager({
       />
 
       {questions.length === 0 ? (
-        <p className="admin-empty">No questions yet — add the first one above.</p>
+        <p className="admin-empty">No questions yet. Add the first one above.</p>
       ) : (
         <div className="question-list">
           {questions.map((q, i) => (

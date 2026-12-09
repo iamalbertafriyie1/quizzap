@@ -19,7 +19,7 @@ export default function TermsScreen({ quiz, onAccept }: TermsScreenProps) {
       <div className="card">
         <h2>{quiz.title}</h2>
         <p className="quiz-meta">
-          {quiz.subject} — {quiz.duration_minutes} minutes
+          {quiz.subject} ({quiz.duration_minutes} minutes)
         </p>
 
         <h3>Before you start</h3>
@@ -31,9 +31,9 @@ export default function TermsScreen({ quiz, onAccept }: TermsScreenProps) {
           </li>
           <li>
             If you accidentally reload this tab mid-quiz, you can pick up right
-            where you left off — your progress is saved in this browser tab.
-            Closing the tab, switching browsers, or switching devices will lose
-            it, though, so stick to this tab until you submit.
+            where you left off, since your progress is saved in this browser
+            tab. Closing the tab, switching browsers, or switching devices
+            will lose it, though, so stick to this tab until you submit.
           </li>
           <li>
             You can move between questions freely using the jump grid before
@@ -41,13 +41,13 @@ export default function TermsScreen({ quiz, onAccept }: TermsScreenProps) {
           </li>
           <li>
             If time runs out before you submit, your current answers are
-            submitted automatically — answer every question you can before the
-            timer reaches zero.
+            submitted automatically, so answer every question you can before
+            the timer reaches zero.
           </li>
           <li>
             Enter your name and email accurately. They&apos;re recorded exactly
-            as typed and are how your instructor identifies your result — they
-            are not verified.
+            as typed and are how your instructor identifies your result,
+            though they are not verified.
           </li>
           <li>
             Complete the quiz in one sitting, without outside help or reference
@@ -57,7 +57,7 @@ export default function TermsScreen({ quiz, onAccept }: TermsScreenProps) {
             <li>The pass mark for this quiz is {quiz.pass_threshold_pct}%.</li>
           )}
           <li>
-            Your score is calculated after you submit — correct answers
+            Your score is calculated after you submit. Correct answers
             aren&apos;t shown anywhere before then.
           </li>
         </ul>

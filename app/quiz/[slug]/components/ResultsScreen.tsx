@@ -27,7 +27,7 @@ export default function ResultsScreen({ result }: ResultsScreenProps) {
         {result.timed_out && (
           <p>
             <span className="results-timedout">
-              Submitted automatically — time ran out
+              Submitted automatically because time ran out
             </span>
           </p>
         )}
