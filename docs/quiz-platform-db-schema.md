@@ -70,7 +70,7 @@ This schema implements the data model from the decisions doc, with exact Appwrit
 | `total` | integer | 1–1000 | yes | — | denormalized question count at time of attempt |
 | `percentage` | float | 0–100 | yes | — | computed server-side |
 | `timed_out` | boolean | — | yes | false | true if the server determined the attempt exceeded `duration_minutes` |
-| `tab_switches` | integer | 0–10000 | yes | 0 | client-reported count of times the student's tab lost focus/visibility during the quiz phase; a deterrent/signal shown to the admin, not used for automatic scoring or blocking |
+| `tab_switches` | integer | 0–10000 | no | 0 | client-reported count of times the student's tab lost focus/visibility during the quiz phase; a deterrent/signal shown to the admin, not used for automatic scoring or blocking. Not required at the Appwrite level (Appwrite doesn't allow a default on a required attribute) — same pattern as `timed_out` above; the API route and validation still treat it as always-present in practice |
 | `started_at` | datetime | — | yes | — | client-reported, used for duration display only — not trusted for timing enforcement |
 | `finished_at` | datetime | — | yes | now() | **server-stamped**, authoritative for timing enforcement |
 
@@ -113,18 +113,25 @@ This keeps every trust-sensitive computation (score, timing, correctness) on the
 
 ---
 
-## Migration note (adding `tab_switches` to an existing `attempts` collection)
+## Migration note (adding `tab_switches` to an existing `attempts` table)
 
-If your `attempts` collection was created before this attribute existed,
-Appwrite will reject new submissions until you add it manually:
+The `tab_switches` column is already declared in `appwrite.config.json`
+(on the `attempts` table, right after `timed_out`), so this ships the same
+way every other schema change does:
 
-1. Appwrite console → Databases → your database → `attempts` collection → Attributes → Create attribute.
-2. Type: Integer. Key: `tab_switches`. Required: yes. Default: `0`. Min: `0`, Max: `10000`.
-3. Wait for its status to flip from "processing" to "available" before testing a submission.
+```
+appwrite push tables
+```
+
+Pick `attempts` when prompted (or pass `--all` / the table id, per however
+you normally run this). No manual console step needed. Wait for the new
+column's status to flip from "processing" to "available" in the console
+or via `appwrite tables-db list-columns` before testing a live submission —
+submissions will 400 until it's live.
 
 No backfill needed for existing rows — this is a forward-only addition; old
-attempts simply won't have the column populated by the admin UI (it'll show
-as the table's existing empty-state placeholder).
+attempts simply won't have the column populated (it'll show as the table's
+existing empty-state placeholder, the same `—` used elsewhere).
 
 ## Migration note (from existing question banks)
 
