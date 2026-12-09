@@ -35,34 +35,51 @@ function getClient(): Client {
 async function wipeAttempts(db: Databases) {
   console.log("\n--- Attempts ---");
   let deleted = 0;
-  let page = await db.listDocuments(DATABASE_ID, ATTEMPTS_COLLECTION, [
-    Query.limit(100),
-  ]);
+  let listed = 0;
 
-  if (page.total === 0) {
-    console.log("No attempts found — already clean.");
-    return;
-  }
+  // In a live run, deleting documents shrinks the collection, so re-querying
+  // from the top (no offset) each time naturally converges to an empty page.
+  // In a dry run nothing is deleted, so that same approach would loop
+  // forever re-listing the same page — instead page forward with Query.cursorAfter
+  // and stop once we've seen every document exactly once.
+  let cursor: string | undefined;
 
-  while (page.documents.length > 0) {
+  while (true) {
+    const queries = [Query.limit(100)];
+    if (DRY_RUN && cursor) queries.push(Query.cursorAfter(cursor));
+    const page = await db.listDocuments(
+      DATABASE_ID,
+      ATTEMPTS_COLLECTION,
+      queries,
+    );
+
+    if (page.documents.length === 0) break;
+
     for (const doc of page.documents) {
       if (DRY_RUN) {
         console.log(
           `[dry run] would delete attempt ${doc.$id} (quiz_id=${(doc as any).quiz_id}, student=${(doc as any).student_email})`,
         );
+        listed++;
       } else {
         await db.deleteDocument(DATABASE_ID, ATTEMPTS_COLLECTION, doc.$id);
         deleted++;
       }
     }
-    page = await db.listDocuments(DATABASE_ID, ATTEMPTS_COLLECTION, [
-      Query.limit(100),
-    ]);
+
+    if (DRY_RUN) {
+      cursor = page.documents[page.documents.length - 1].$id;
+      if (page.documents.length < 100) break; // last page
+    }
+    // live run: loop again with no cursor — deleted docs are gone, so the
+    // next "top" page is naturally the next batch of survivors.
   }
 
   console.log(
     DRY_RUN
-      ? `[dry run] ${deleted === 0 ? "would delete all listed attempts above" : ""}`
+      ? listed === 0
+        ? "No attempts found — already clean."
+        : `[dry run] would delete ${listed} attempt(s) total (listed above).`
       : `Deleted ${deleted} attempt(s).`,
   );
 }
@@ -70,8 +87,8 @@ async function wipeAttempts(db: Databases) {
 async function wipeAdmins(users: Users) {
   console.log("\n--- Admin users ---");
   const page = await users.list([Query.limit(100)]);
-  const admins = page.users.filter((u) =>
-    Array.isArray(u.labels) && u.labels.includes("admin"),
+  const admins = page.users.filter(
+    (u) => Array.isArray(u.labels) && u.labels.includes("admin"),
   );
 
   if (admins.length === 0) {
