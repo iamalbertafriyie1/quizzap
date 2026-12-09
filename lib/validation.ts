@@ -36,6 +36,9 @@ export function validateSubmitAttemptPayload(
     isValidEmail(b.student_email) &&
     Array.isArray(b.answers) &&
     typeof b.started_at === "string" &&
-    typeof b.timed_out === "boolean"
+    typeof b.timed_out === "boolean" &&
+    typeof b.tab_switches === "number" &&
+    Number.isFinite(b.tab_switches) &&
+    b.tab_switches >= 0
   );
 }

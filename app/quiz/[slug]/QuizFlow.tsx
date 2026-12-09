@@ -38,6 +38,7 @@ import QuestionCard from "./components/QuestionCard";
 import JumpGrid from "./components/JumpGrid";
 import Timer from "./components/Timer";
 import ResultsScreen from "./components/ResultsScreen";
+import ScreenWatermark from "./components/ScreenWatermark";
 
 type Phase =
   | "restoring"
@@ -62,6 +63,7 @@ interface StoredProgress {
   answers: Record<string, OptionKey | null>;
   startedAt: string;
   currentIndex: number;
+  tabSwitches: number;
 }
 
 const STORAGE_PREFIX = "quizapp:progress:";
@@ -97,6 +99,10 @@ function loadProgress(quizId: string): StoredProgress | null {
       startedAt: parsed.startedAt,
       currentIndex:
         typeof parsed.currentIndex === "number" ? parsed.currentIndex : 0,
+      // Falls back to 0 for progress saved before this field existed,
+      // rather than failing the whole restore over one missing count.
+      tabSwitches:
+        typeof parsed.tabSwitches === "number" ? parsed.tabSwitches : 0,
     };
   } catch {
     // Corrupt JSON, storage disabled, or inaccessible — treat as no saved
@@ -145,6 +151,11 @@ export default function QuizFlow({ quiz, availability }: QuizFlowProps) {
   // id, since JumpGrid and prev/next both work off position.
   const [currentIndex, setCurrentIndex] = useState(0);
 
+  // Counts how many times this tab lost focus/visibility once the quiz
+  // phase started — see the useEffect below. A signal for the admin, never
+  // used client-side to block or auto-fail anything.
+  const [tabSwitches, setTabSwitches] = useState(0);
+
   // Runs once on mount, before anything else is shown: resume an
   // in-progress attempt if one was saved for this quiz, otherwise fall
   // through to the normal terms screen. Using a dedicated "restoring"
@@ -160,6 +171,7 @@ export default function QuizFlow({ quiz, availability }: QuizFlowProps) {
       setAnswers(saved.answers);
       setStartedAt(saved.startedAt);
       setCurrentIndex(saved.currentIndex);
+      setTabSwitches(saved.tabSwitches);
       setPhase("quiz");
     } else if (availability !== "open") {
       // No in-progress attempt to resume, and the admin hasn't opened this
@@ -188,6 +200,7 @@ export default function QuizFlow({ quiz, availability }: QuizFlowProps) {
       answers,
       startedAt,
       currentIndex,
+      tabSwitches,
     });
   }, [
     phase,
@@ -198,7 +211,33 @@ export default function QuizFlow({ quiz, availability }: QuizFlowProps) {
     answers,
     startedAt,
     currentIndex,
+    tabSwitches,
   ]);
+
+  // Deterrent signal, not a prevention mechanism: a website has no way to
+  // block or even detect a native screenshot, screen recording, or a photo
+  // taken with a second device — see the conversation this came from. What
+  // it CAN see is the tab losing focus or visibility, which happens when a
+  // student switches apps, opens another window, or backgrounds the
+  // browser, so this is recorded as a count the admin can glance at
+  // alongside each attempt.
+  useEffect(() => {
+    if (phase !== "quiz") return;
+
+    // visibilitychange alone (not also window "blur") deliberately: blur
+    // also fires for things like clicking into an undocked devtools panel,
+    // which would double-count the same real switch and add noise without
+    // adding signal — document.hidden is the more reliable "actually went
+    // away" check, and it's what fires when a phone's app-switcher,
+    // lock screen, or another app comes to the foreground.
+    function onVisibilityChange() {
+      if (document.hidden) setTabSwitches((prev) => prev + 1);
+    }
+
+    document.addEventListener("visibilitychange", onVisibilityChange);
+    return () =>
+      document.removeEventListener("visibilitychange", onVisibilityChange);
+  }, [phase]);
 
   async function handleNameEmailSubmit(name: string, email: string) {
     setStudentName(name);
@@ -305,6 +344,7 @@ export default function QuizFlow({ quiz, availability }: QuizFlowProps) {
           answers: orderedAnswers,
           started_at: startedAt,
           timed_out: timedOut,
+          tab_switches: tabSwitches,
         }),
       });
 
@@ -370,7 +410,15 @@ export default function QuizFlow({ quiz, availability }: QuizFlowProps) {
       )}
 
       {phase === "quiz" && pageQuestions.length > 0 && startedAt && (
-        <div className="container quiz-layout">
+        <div
+          className="container quiz-layout quiz-protected"
+          onCopy={(e) => e.preventDefault()}
+          onContextMenu={(e) => e.preventDefault()}
+        >
+          <ScreenWatermark
+            label={`${studentName} · ${studentEmail}`}
+            timestamp={startedAt}
+          />
           <div className="quiz-sidebar">
             <p className="quiz-meta">
               {quiz.title}: {answeredIndexes.length}/{questions.length}{" "}
@@ -378,6 +426,9 @@ export default function QuizFlow({ quiz, availability }: QuizFlowProps) {
             </p>
             <p className="quiz-meta quiz-meta-page">
               Page {currentPage + 1} of {totalPages}
+            </p>
+            <p className="quiz-meta quiz-meta-notice">
+              This screen is watermarked with your name and email.
             </p>
             <Timer
               startedAt={startedAt}

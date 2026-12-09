@@ -17,6 +17,9 @@ export default function AttemptsTable({ attempts }: AttemptsTableProps) {
             <th>Score</th>
             <th>%</th>
             <th>Timed out</th>
+            <th title="Times the student's tab lost focus during the quiz — a signal, not proof of cheating">
+              Tab switches
+            </th>
             <th>Finished at</th>
           </tr>
         </thead>
@@ -30,6 +33,13 @@ export default function AttemptsTable({ attempts }: AttemptsTableProps) {
               </td>
               <td>{a.percentage.toFixed(1)}</td>
               <td>{a.timed_out ? "Yes" : "No"}</td>
+              <td
+                className={
+                  a.tab_switches > 0 ? "attempt-tab-switches-flag" : undefined
+                }
+              >
+                {a.tab_switches ?? "—"}
+              </td>
               <td>{a.finished_at}</td>
             </tr>
           ))}

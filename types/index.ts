@@ -43,6 +43,12 @@ export interface Attempt {
   total: number;
   percentage: number;
   timed_out: boolean;
+  // Number of times the student's tab was hidden, backgrounded, or lost
+  // focus during the quiz phase (switched app/tab, minimized, took a
+  // screenshot gesture on some OSes, etc). Not proof of cheating on its
+  // own — it's a deterrent/signal, surfaced to the admin on the attempts
+  // table, not used to block or penalize automatically.
+  tab_switches: number;
   started_at: string;
   finished_at: string;
 }
@@ -69,4 +75,5 @@ export interface SubmitAttemptPayload {
   answers: (OptionKey | null)[];
   started_at: string;
   timed_out: boolean;
+  tab_switches: number;
 }

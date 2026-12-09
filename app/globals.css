@@ -607,6 +607,37 @@ a {
   }
 }
 
+/* position: fixed + inset: 0 covers the full viewport regardless of page
+   scroll position, so the tiled background-image (set inline per-student
+   in ScreenWatermark.tsx) always has a tile sitting at dead center, not
+   just along an edge that's trivial to crop out of a screenshot.
+   z-index is high so it composites over the quiz content in any capture,
+   but pointer-events: none means it never blocks reading or clicking. */
+.screen-watermark {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  pointer-events: none;
+  user-select: none;
+  background-repeat: repeat;
+}
+
+/* Best-effort deterrent against casual copy/paste of question text. Easily
+   bypassed by anyone who opens dev tools or just screenshots anyway — see
+   the ScreenWatermark comment above for why there's no real prevention
+   available from a website. */
+.quiz-protected {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Flags a nonzero tab-switch count in the attempts table so an admin can
+   spot it while scanning, without implying guilt on its own. */
+.attempt-tab-switches-flag {
+  color: var(--color-warning-700, #92400e);
+  font-weight: 600;
+}
+
 /* Lets a wide table (more columns than a phone screen can fit) scroll
    horizontally inside its own box instead of forcing the whole page to
    scroll sideways or squashing columns unreadably. */
@@ -678,6 +709,12 @@ a {
   font-weight: 400;
   color: var(--color-text-muted, #666);
   margin-top: -0.5rem;
+}
+
+.quiz-meta-notice {
+  font-weight: 400;
+  font-size: 0.8125rem;
+  color: var(--color-text-muted, #666);
 }
 
 .quiz-page-question {

@@ -94,6 +94,12 @@ export async function POST(request: Request) {
   // time and then telling the server nothing happened.
   const timed_out = result.timed_out || body.timed_out;
 
+  // Client-reported, same trust level as timed_out: it can only ever make
+  // the student look more suspicious, never less, so there's no incentive
+  // to lie downward, and nothing server-side to cross-check it against.
+  // Rounded/clamped defensively rather than trusted as already-clean input.
+  const tab_switches = Math.max(0, Math.round(body.tab_switches));
+
   await createAttempt({
     quiz_id: quiz.$id,
     student_name: body.student_name.trim(),
@@ -103,6 +109,7 @@ export async function POST(request: Request) {
     total: result.total,
     percentage: result.percentage,
     timed_out,
+    tab_switches,
     started_at: startedAt.toISOString(),
     finished_at: finishedAt.toISOString(),
   });

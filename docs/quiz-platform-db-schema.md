@@ -70,6 +70,7 @@ This schema implements the data model from the decisions doc, with exact Appwrit
 | `total` | integer | 1–1000 | yes | — | denormalized question count at time of attempt |
 | `percentage` | float | 0–100 | yes | — | computed server-side |
 | `timed_out` | boolean | — | yes | false | true if the server determined the attempt exceeded `duration_minutes` |
+| `tab_switches` | integer | 0–10000 | yes | 0 | client-reported count of times the student's tab lost focus/visibility during the quiz phase; a deterrent/signal shown to the admin, not used for automatic scoring or blocking |
 | `started_at` | datetime | — | yes | — | client-reported, used for duration display only — not trusted for timing enforcement |
 | `finished_at` | datetime | — | yes | now() | **server-stamped**, authoritative for timing enforcement |
 
@@ -111,6 +112,19 @@ body: { quiz_id, student_name, student_email, answers, started_at, timed_out }
 This keeps every trust-sensitive computation (score, timing, correctness) on the server, closing the gaps the artifact version had.
 
 ---
+
+## Migration note (adding `tab_switches` to an existing `attempts` collection)
+
+If your `attempts` collection was created before this attribute existed,
+Appwrite will reject new submissions until you add it manually:
+
+1. Appwrite console → Databases → your database → `attempts` collection → Attributes → Create attribute.
+2. Type: Integer. Key: `tab_switches`. Required: yes. Default: `0`. Min: `0`, Max: `10000`.
+3. Wait for its status to flip from "processing" to "available" before testing a submission.
+
+No backfill needed for existing rows — this is a forward-only addition; old
+attempts simply won't have the column populated by the admin UI (it'll show
+as the table's existing empty-state placeholder).
 
 ## Migration note (from existing question banks)
 
