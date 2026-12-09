@@ -1,0 +1,1322 @@
+[
+  {
+    "question": "According to the notes, what fraction of older adults fall each year?",
+    "options": {
+      "A": "1 in 2",
+      "B": "1 in 10",
+      "C": "1 in 5",
+      "D": "1 in 3"
+    },
+    "correct": "D",
+    "explanation": "The notes state 1 in 3 older adults fall each year, making falls a leading cause of injury in this age group."
+  },
+  {
+    "question": "The Safety principle in aged care management primarily ensures:",
+    "options": {
+      "A": "Isolation from family",
+      "B": "Minimal nurse involvement",
+      "C": "A safe physical and psychosocial environment to prevent falls, injury, and abuse",
+      "D": "Rapid discharge from care"
+    },
+    "correct": "C",
+    "explanation": "Safety ensures a safe physical and psychosocial environment specifically to prevent falls, injury, and abuse among older adults receiving care."
+  },
+  {
+    "question": "Patient-Centered Care as a principle of Home-Based Nursing means care should be based on:",
+    "options": {
+      "A": "The patient's needs, preferences, and spiritual needs",
+      "B": "Institutional convenience",
+      "C": "Standardized protocols only",
+      "D": "Insurance requirements"
+    },
+    "correct": "A",
+    "explanation": "Patient-Centered Care in home-based nursing means care is based on the patient's needs and preferences, addressing physical, psychological, social, cultural, and spiritual needs."
+  },
+  {
+    "question": "Which professional is NOT typically listed as a member of the rehabilitation team for the aged?",
+    "options": {
+      "A": "Occupational Therapist",
+      "B": "Social Worker",
+      "C": "Pharmaceutical Sales Representative",
+      "D": "Physiotherapist"
+    },
+    "correct": "C",
+    "explanation": "The rehabilitation team includes nurse, physician/geriatrician, physiotherapist, occupational therapist, social worker, psychologist, dietitian, and family caregivers \u2014 not sales representatives."
+  },
+  {
+    "question": "The Home-Based Nursing Process begins with which step?",
+    "options": {
+      "A": "Assessment of patient, family, and home environment",
+      "B": "Planning",
+      "C": "Evaluation",
+      "D": "Implementation"
+    },
+    "correct": "A",
+    "explanation": "The process begins with Assessment of the patient, family, and home environment, followed by nursing diagnosis, planning, implementation, and evaluation."
+  },
+  {
+    "question": "For nutrition-related health promotion, nurses can refer older adults to community resources such as:",
+    "options": {
+      "A": "Hospital cafeterias only",
+      "B": "Fitness centers only",
+      "C": "Private chefs exclusively",
+      "D": "Meals on Wheels or senior meal site centers"
+    },
+    "correct": "D",
+    "explanation": "Nurses can initiate referrals to social workers for assistance and promote community resources such as Meals on Wheels or senior meal site centers."
+  },
+  {
+    "question": "Home-based nursing in Ghana is strictly governed by which legal framework?",
+    "options": {
+      "A": "The Health Professionals Regulatory Act 2013 (Act 857) and Nurses and Midwives Act 1972-NRCD 117",
+      "B": "The Local Government Act",
+      "C": "The Ghana Education Act",
+      "D": "Only the Mental Health Act"
+    },
+    "correct": "A",
+    "explanation": "Ghana's home-based nursing is governed by the Health Professionals Regulatory Act 2013 (Act 857) and the Nurses and Midwives Act, 1972-NRCD 117."
+  },
+  {
+    "question": "Donepezil, Rivastigmine, and Galantamine are examples of:",
+    "options": {
+      "A": "Cognitive enhancers used in pharmacological management of dementia",
+      "B": "Antidepressants",
+      "C": "Antihypertensives",
+      "D": "Antibiotics"
+    },
+    "correct": "A",
+    "explanation": "Donepezil, Rivastigmine, and Galantamine are cognitive enhancers that may improve memory and cognitive function in some dementia patients."
+  },
+  {
+    "question": "What does gerontology study?",
+    "options": {
+      "A": "Only diseases of older adults",
+      "B": "Biological, psychological, social, and environmental aspects of aging across the lifespan",
+      "C": "Only nursing care in hospitals",
+      "D": "Only the clinical treatment of older patients"
+    },
+    "correct": "B",
+    "explanation": "Gerontology is a broad, multidisciplinary study of aging and older adults, not limited to disease or clinical treatment; it covers aging across the whole lifespan."
+  },
+  {
+    "question": "Nonstochastic theories of ageing propose that ageing occurs:",
+    "options": {
+      "A": "Randomly, due to accumulated damage",
+      "B": "According to a predetermined, programmed biological timetable",
+      "C": "Only due to environmental exposure",
+      "D": "Only due to social factors"
+    },
+    "correct": "B",
+    "explanation": "Nonstochastic theories state ageing follows a predetermined, programmed timetable controlled by genes and biological mechanisms, contrasting with random stochastic damage."
+  },
+  {
+    "question": "Gerontological nursing is best described as:",
+    "options": {
+      "A": "A broad social science",
+      "B": "A purely administrative nursing role",
+      "C": "A medical specialty for disease treatment",
+      "D": "A specialized nursing field using aging knowledge to provide holistic care"
+    },
+    "correct": "D",
+    "explanation": "Gerontological nursing applies knowledge of the aging process to holistic care across acute, long-term, and community settings, distinct from geriatrics' medical focus."
+  },
+  {
+    "question": "An expected endocrine finding in ageing is:",
+    "options": {
+      "A": "Altered hormone production and reduced ability to adapt to stress",
+      "B": "Signs of infection",
+      "C": "Blood glucose levels out of range",
+      "D": "Unintended weight changes"
+    },
+    "correct": "A",
+    "explanation": "Expected endocrine ageing includes altered hormone production, decreased thyroid function, and reduced ability to adapt to stress, differing from acute abnormal findings."
+  },
+  {
+    "question": "The Orgel (Error) Theory attributes ageing to:",
+    "options": {
+      "A": "Wear and tear of body cells",
+      "B": "Social withdrawal",
+      "C": "Accumulation of errors in DNA and RNA synthesis",
+      "D": "Hormonal imbalance"
+    },
+    "correct": "C",
+    "explanation": "Orgel's Error Theory proposes that accumulated errors in DNA and RNA synthesis cause abnormal proteins, cellular dysfunction, and eventual cell death."
+  },
+  {
+    "question": "Ageism is best defined as:",
+    "options": {
+      "A": "A theory of cellular ageing",
+      "B": "A medical condition of old age",
+      "C": "A nursing specialty",
+      "D": "Prejudice, discrimination, stereotyping, or unfair treatment based on age"
+    },
+    "correct": "D",
+    "explanation": "Ageism is prejudice, discrimination, stereotyping, or unfair treatment of individuals based on their age, most commonly directed toward older adults."
+  },
+  {
+    "question": "In the SPICES tool, 'I' stands for:",
+    "options": {
+      "A": "Independence level",
+      "B": "Incontinence",
+      "C": "Infection risk",
+      "D": "Immunization status"
+    },
+    "correct": "B",
+    "explanation": "'I' in SPICES stands for Incontinence, a common and important problem area to assess in older adults' daily functioning."
+  },
+  {
+    "question": "Curative Care within Home-Based Nursing's scope primarily involves:",
+    "options": {
+      "A": "Only social support",
+      "B": "Only transportation assistance",
+      "C": "Only spiritual care",
+      "D": "Medication administration"
+    },
+    "correct": "D",
+    "explanation": "Curative Care within the scope of home-based nursing primarily involves medication administration, addressing active treatment needs in the home setting."
+  },
+  {
+    "question": "Centenarians are defined as individuals aged:",
+    "options": {
+      "A": "100 years and above",
+      "B": "90 years and above",
+      "C": "95 years and above",
+      "D": "85 years and above"
+    },
+    "correct": "A",
+    "explanation": "Centenarians are 100 years and above, noted for exceptional longevity though often with significant chronic health conditions requiring long-term care."
+  },
+  {
+    "question": "'Partially Dependent Older Adults' require assistance with:",
+    "options": {
+      "A": "Certain ADLs due to illness, weakness, or disability",
+      "B": "Complete care for all activities",
+      "C": "No activities at all",
+      "D": "Only social activities"
+    },
+    "correct": "A",
+    "explanation": "Partially Dependent Older Adults need some assistance with certain daily activities due to illness, weakness, or disability, but are not fully dependent."
+  },
+  {
+    "question": "Lewy Body Dementia is associated with:",
+    "options": {
+      "A": "Abnormal protein deposits (Lewy bodies) in the brain",
+      "B": "Normal ageing changes",
+      "C": "Frontal and temporal lobe damage exclusively",
+      "D": "Reduced blood supply only"
+    },
+    "correct": "A",
+    "explanation": "Lewy Body Dementia is associated with abnormal protein deposits (Lewy bodies) in the brain, a distinct pathological cause from vascular or frontotemporal dementia."
+  },
+  {
+    "question": "Cardiovascular diseases such as heart failure and coronary artery disease in the aged arise from:",
+    "options": {
+      "A": "Only genetic factors",
+      "B": "Lack of education",
+      "C": "Social isolation alone",
+      "D": "Age-related changes in the heart and blood vessels"
+    },
+    "correct": "D",
+    "explanation": "Cardiovascular diseases arise from age-related changes in the heart and blood vessels, presenting with fatigue, breathlessness, and edema, managed via lifestyle and monitoring."
+  },
+  {
+    "question": "A critical gastrointestinal finding requiring immediate notification is:",
+    "options": {
+      "A": "Impaired rectal sensation",
+      "B": "Hemorrhoids",
+      "C": "Black stool or blood in stool",
+      "D": "Decreased gut motility"
+    },
+    "correct": "C",
+    "explanation": "Black stool or blood in stool are critical GI findings requiring immediate notification, alongside unintended weight loss and urine output below 30 mL/hour."
+  },
+  {
+    "question": "The Wear and Tear Theory explains ageing through:",
+    "options": {
+      "A": "Cross-linking of proteins",
+      "B": "Random free radical damage",
+      "C": "Genetic programming",
+      "D": "Repeated use wearing out body cells and tissues"
+    },
+    "correct": "D",
+    "explanation": "Wear and Tear Theory states body cells and tissues wear out through repeated use, exemplified by joint degeneration, osteoarthritis, and muscle deterioration."
+  },
+  {
+    "question": "Urinary Incontinence in older adults refers to:",
+    "options": {
+      "A": "Increased bladder capacity",
+      "B": "Normal urinary habits",
+      "C": "Involuntary loss of bladder control due to weakened pelvic muscles or underlying illness",
+      "D": "Voluntary control of bladder function"
+    },
+    "correct": "C",
+    "explanation": "Urinary incontinence is involuntary loss of bladder control, often from weakened pelvic muscles or underlying illness, common in older adults."
+  },
+  {
+    "question": "The Free Radical Theory explains ageing as caused by:",
+    "options": {
+      "A": "Programmed cell death",
+      "B": "Declining hormone levels",
+      "C": "Free radicals damaging cells during normal metabolism",
+      "D": "Cross-linking of proteins"
+    },
+    "correct": "C",
+    "explanation": "Free Radical Theory attributes ageing to free radicals damaging cells during normal metabolism, causing DNA damage, lipid destruction, and protein damage."
+  },
+  {
+    "question": "The most common cause of dementia is:",
+    "options": {
+      "A": "Lewy Body Dementia",
+      "B": "Vascular Dementia",
+      "C": "Alzheimer's Disease",
+      "D": "Frontotemporal Dementia"
+    },
+    "correct": "C",
+    "explanation": "Alzheimer's Disease is identified as the most common cause of dementia, characterized by progressive memory loss and cognitive decline."
+  },
+  {
+    "question": "In Ghana, the 'aged' or older adult is officially defined as anyone:",
+    "options": {
+      "A": "55 years and older",
+      "B": "65 years and older",
+      "C": "60 years and older",
+      "D": "70 years and older"
+    },
+    "correct": "C",
+    "explanation": "Ghana officially defines the aged as 60 years and older, aligning with the WHO definition rather than the developed-world 65-year threshold."
+  },
+  {
+    "question": "Which characteristic belongs to 'Despair' in Erikson's theory, not 'Integrity'?",
+    "options": {
+      "A": "Regret and fear of death",
+      "B": "Reviewing life accomplishments positively",
+      "C": "Satisfaction with life",
+      "D": "Acceptance of aging and death"
+    },
+    "correct": "A",
+    "explanation": "Despair is characterized by regret, dissatisfaction, and fear of death, contrasting with Integrity's acceptance of aging, death, and satisfaction with life."
+  },
+  {
+    "question": "In the SPICES tool, 'P' stands for:",
+    "options": {
+      "A": "Prevention of falls",
+      "B": "Problems with Eating or Feeding",
+      "C": "Pain management",
+      "D": "Prescription review"
+    },
+    "correct": "B",
+    "explanation": "'P' in SPICES stands for Problems with Eating or Feeding, addressing nutritional and feeding difficulties common in older adults."
+  },
+  {
+    "question": "Vascular Dementia results from:",
+    "options": {
+      "A": "Abnormal protein deposits (Lewy bodies)",
+      "B": "Damage to frontal and temporal lobes",
+      "C": "Advanced Parkinson's disease",
+      "D": "Reduced blood supply to the brain, often after strokes"
+    },
+    "correct": "D",
+    "explanation": "Vascular Dementia results from reduced blood supply to the brain, often occurring after strokes, differing from Alzheimer's amyloid-related mechanism."
+  },
+  {
+    "question": "The Connective Tissue (Cross-Linking) Theory proposes ageing occurs because:",
+    "options": {
+      "A": "Cells reach a maximum division limit",
+      "B": "Genes activate programmed cell death",
+      "C": "Hormones decline with age",
+      "D": "Proteins cross-link, causing tissues to lose elasticity"
+    },
+    "correct": "D",
+    "explanation": "Cross-Linking Theory holds that cross-linking of proteins causes tissues to lose elasticity, leading to effects like wrinkled skin and stiff blood vessels."
+  },
+  {
+    "question": "Home-Based Nursing is best defined as:",
+    "options": {
+      "A": "Provision of comprehensive nursing care and health services in the patient's home environment",
+      "B": "Purely administrative healthcare planning",
+      "C": "Only hospital-based acute care",
+      "D": "Only emergency room services"
+    },
+    "correct": "A",
+    "explanation": "Home-Based Nursing involves assessing, planning, implementing, and evaluating nursing care and health services delivered in the patient's home environment."
+  },
+  {
+    "question": "A critical cardiovascular finding requiring immediate provider notification includes:",
+    "options": {
+      "A": "Decreased gut motility",
+      "B": "Chest pain or new onset of hypertension",
+      "C": "Decreased bone density",
+      "D": "Decreased lung compliance"
+    },
+    "correct": "B",
+    "explanation": "Chest pain, new onset/changes in vital signs, or new hypertension are flagged as critical cardiovascular conditions needing immediate notification."
+  },
+  {
+    "question": "Which is a core principle of aged care centered on the individual's unique needs?",
+    "options": {
+      "A": "Person-Centered Care",
+      "B": "Disengagement-based care",
+      "C": "Institution-centered scheduling",
+      "D": "Standardized care for all"
+    },
+    "correct": "A",
+    "explanation": "Person-Centered Care means planning and delivering care around the older adult's unique needs, preferences, and values, rather than a standardized approach."
+  },
+  {
+    "question": "In the Late Stage of dementia, a common sign is:",
+    "options": {
+      "A": "Mild confusion about time",
+      "B": "Reduced concentration only",
+      "C": "Mild memory lapses",
+      "D": "Severe memory loss and complete dependence on caregivers"
+    },
+    "correct": "D",
+    "explanation": "Late-stage signs include severe memory loss, inability to communicate effectively, loss of mobility, incontinence, and complete dependence on caregivers."
+  },
+  {
+    "question": "Refusing employment opportunities to someone solely because they are older is an example of:",
+    "options": {
+      "A": "Prejudice",
+      "B": "Continuity",
+      "C": "Discrimination",
+      "D": "Stereotyping"
+    },
+    "correct": "C",
+    "explanation": "This is discrimination \u2014 treating people unfairly, such as refusing employment, solely because of their age, an action-based form of ageism."
+  },
+  {
+    "question": "A key safe medication use strategy for older adults is to:",
+    "options": {
+      "A": "Skip medication reconciliation at clinic visits",
+      "B": "Fill all medications at the same pharmacy to check for interactions",
+      "C": "Avoid pill dispensers",
+      "D": "Use multiple pharmacies for convenience"
+    },
+    "correct": "B",
+    "explanation": "Filling all medications at the same pharmacy allows checking for interactions and duplications; pill dispensers and medication reconciliation are also recommended."
+  },
+  {
+    "question": "A critical musculoskeletal finding requiring immediate notification is:",
+    "options": {
+      "A": "Joint changes from degeneration",
+      "B": "Loss of bone density",
+      "C": "Sudden onset of unilateral weakness, facial drooping, or slurred speech",
+      "D": "Decreased proprioception"
+    },
+    "correct": "C",
+    "explanation": "Sudden unilateral weakness, facial drooping, or slurred speech are critical signs (possibly stroke) requiring immediate emergency notification, not normal ageing changes."
+  },
+  {
+    "question": "Which is listed as a complication of dementia?",
+    "options": {
+      "A": "Enhanced mobility",
+      "B": "Falls and injuries, malnutrition, and pressure ulcers",
+      "C": "Reduced infection risk",
+      "D": "Improved nutrition status"
+    },
+    "correct": "B",
+    "explanation": "Complications of dementia include falls and injuries, malnutrition, dehydration, pressure ulcers, infections, and depression, reflecting its wide-ranging impact on health."
+  },
+  {
+    "question": "The Multidisciplinary Approach in aged care management involves:",
+    "options": {
+      "A": "A single physician making all decisions",
+      "B": "Only family members managing care",
+      "C": "Only nurses providing care",
+      "D": "A team of professionals such as physicians, physiotherapists, social workers, and dietitians"
+    },
+    "correct": "D",
+    "explanation": "The Multidisciplinary Approach involves a team of professionals \u2014 physicians, physiotherapists, social workers, dietitians, nurses \u2014 collaborating in planning and delivering care."
+  },
+  {
+    "question": "Individuals 85 years and above are categorized as:",
+    "options": {
+      "A": "Oldest-Old (Very Old)",
+      "B": "Old-Old",
+      "C": "Young-Old",
+      "D": "Centenarians"
+    },
+    "correct": "A",
+    "explanation": "Oldest-Old (Very Old) is 85 years and above, characterized by greater frailty and increased risk of falls, dementia, and sensory impairment."
+  },
+  {
+    "question": "Which enzyme can extend telomeres, according to the Gene/Biological Clock Theory?",
+    "options": {
+      "A": "Estrogen",
+      "B": "Melatonin",
+      "C": "Telomerase",
+      "D": "Cortisol"
+    },
+    "correct": "C",
+    "explanation": "Telomerase is the enzyme that can extend telomeres, countering the shortening that otherwise occurs with each cell division under this theory."
+  },
+  {
+    "question": "Social Rehabilitation for the aged primarily helps them:",
+    "options": {
+      "A": "Maintain social relationships and community involvement",
+      "B": "Withdraw from family support",
+      "C": "Discontinue vocational training",
+      "D": "Avoid all community activities"
+    },
+    "correct": "A",
+    "explanation": "Social Rehabilitation helps older adults maintain social relationships and community involvement through clubs, family support, and recreational and leisure activities."
+  },
+  {
+    "question": "Diabetes Mellitus in older adults is characterized by:",
+    "options": {
+      "A": "Decreased risk of complications",
+      "B": "No need for monitoring",
+      "C": "Reduced insulin sensitivity and secretion, requiring diet and blood glucose monitoring",
+      "D": "Increased insulin sensitivity"
+    },
+    "correct": "C",
+    "explanation": "Diabetes Mellitus in the aged involves reduced insulin sensitivity and secretion, managed through diet, medication, and regular blood glucose monitoring."
+  },
+  {
+    "question": "Independent older adults, by functional classification, are able to:",
+    "options": {
+      "A": "Require continuous complete care",
+      "B": "Require some assistance with daily living",
+      "C": "Perform ADLs without assistance",
+      "D": "Depend entirely on caregivers"
+    },
+    "correct": "C",
+    "explanation": "Independent Older Adults can perform activities of daily living (ADLs) such as bathing, dressing, and eating without assistance, unlike partially or fully dependent groups."
+  },
+  {
+    "question": "Benign Prostatic Hyperplasia (BPH) causes:",
+    "options": {
+      "A": "Vaginal dryness",
+      "B": "Hearing loss",
+      "C": "Enlargement of the prostate causing urinary frequency, urgency, and retention",
+      "D": "Visual impairment"
+    },
+    "correct": "C",
+    "explanation": "BPH is enlargement of the prostate in older men, causing urinary frequency, urgency, and retention."
+  },
+  {
+    "question": "Respect for Autonomy and Dignity in aged care means:",
+    "options": {
+      "A": "Making all decisions for the older adult",
+      "B": "Limiting patient choices for efficiency",
+      "C": "Ignoring the patient's preferences",
+      "D": "Involving older adults in decisions about their own care and treating them with respect"
+    },
+    "correct": "D",
+    "explanation": "This principle means older adults are involved in decisions about their own care and treated with respect, preserving their right to self-determination."
+  },
+  {
+    "question": "Dementia is best described as:",
+    "options": {
+      "A": "A condition limited to memory loss only",
+      "B": "A curable acute illness",
+      "C": "A syndrome of progressive decline in memory, thinking, and ability to perform daily activities",
+      "D": "A normal, universal part of ageing"
+    },
+    "correct": "C",
+    "explanation": "Dementia is a syndrome characterized by progressive decline in memory, language, judgment, and ability to perform daily living, interfering with functioning."
+  },
+  {
+    "question": "Selective Optimization with Compensation theory explains successful ageing through:",
+    "options": {
+      "A": "Activity, Disengagement, Continuity",
+      "B": "Stratification, Stratosphere, Status",
+      "C": "Selection, Optimization, Compensation",
+      "D": "Retirement, Isolation, Withdrawal"
+    },
+    "correct": "C",
+    "explanation": "This theory identifies three strategies \u2014 Selection (choosing important activities), Optimization (maximizing strengths), and Compensation (finding alternatives for lost abilities)."
+  },
+  {
+    "question": "The Age Stratification Theory views society as organized into:",
+    "options": {
+      "A": "Purely economic classes",
+      "B": "Age groups that influence roles, status, and resources",
+      "C": "Random social clusters",
+      "D": "Family units only"
+    },
+    "correct": "B",
+    "explanation": "Age Stratification Theory holds society is organized into age groups influencing expectations, roles, status, and resources available to individuals as they age."
+  },
+  {
+    "question": "Holding negative attitudes or beliefs about older adults solely because of their age is called:",
+    "options": {
+      "A": "Stereotyping",
+      "B": "Discrimination",
+      "C": "Disengagement",
+      "D": "Prejudice"
+    },
+    "correct": "D",
+    "explanation": "Prejudice involves holding negative attitudes or beliefs about older people based solely on age, distinct from stereotyping (assumptions) or discrimination (actions)."
+  },
+  {
+    "question": "Extended care becomes necessary when an older adult:",
+    "options": {
+      "A": "Wants to avoid all nursing involvement",
+      "B": "Prefers to live independently",
+      "C": "Needs no additional support",
+      "D": "Requires more care than family members can provide"
+    },
+    "correct": "D",
+    "explanation": "Extended care is needed when an older adult requires more care than family members are able to provide, prompting referrals to care options."
+  },
+  {
+    "question": "The Family Involvement principle in Home-Based Nursing encourages:",
+    "options": {
+      "A": "Excluding family from care decisions",
+      "B": "Isolating the patient from relatives",
+      "C": "Family participation in decision-making and daily care",
+      "D": "Only professional caregivers' involvement"
+    },
+    "correct": "C",
+    "explanation": "Family Involvement encourages family participation in decision-making and daily care, recognizing the family's role alongside the patient-caregiver relationship."
+  },
+  {
+    "question": "Pressure Ulcers (Bedsores) in older adults primarily result from:",
+    "options": {
+      "A": "Prolonged pressure, poor vision, and muscle weakness in immobile or bedridden adults",
+      "B": "Good nutrition",
+      "C": "Strong muscle tone",
+      "D": "Excessive mobility"
+    },
+    "correct": "A",
+    "explanation": "Pressure ulcers result from skin breakdown due to prolonged pressure, poor vision, and muscle weakness, common in immobile or bedridden older adults."
+  },
+  {
+    "question": "In the SPICES tool, 'E' stands for:",
+    "options": {
+      "A": "Education needs",
+      "B": "Emotional distress",
+      "C": "Evidence of Falls",
+      "D": "Elimination patterns"
+    },
+    "correct": "C",
+    "explanation": "'E' in SPICES stands for Evidence of Falls, highlighting the importance of fall risk assessment given its frequency in this age group."
+  },
+  {
+    "question": "A stroke (Cerebrovascular Accident) is caused by:",
+    "options": {
+      "A": "Reduced bone density",
+      "B": "Enlarged prostate",
+      "C": "Interrupted blood flow to the brain",
+      "D": "Joint cartilage degeneration"
+    },
+    "correct": "C",
+    "explanation": "Stroke is caused by interrupted blood flow to the brain, presenting with sudden weakness, slurred speech, or facial drooping."
+  },
+  {
+    "question": "A critical respiratory finding requiring immediate emergency notification is:",
+    "options": {
+      "A": "Hemoptysis or decreased oxygen saturation not responding to treatment",
+      "B": "Reduced lung capacity generally",
+      "C": "Increased chest wall rigidity",
+      "D": "Decreased cough reflex"
+    },
+    "correct": "A",
+    "explanation": "Hemoptysis, decreased oxygen saturation not responding to treatments, and labored breathing are critical respiratory findings needing emergency notification."
+  },
+  {
+    "question": "A critical integumentary finding requiring notification includes:",
+    "options": {
+      "A": "Slower nail growth",
+      "B": "Changes in pigmentation",
+      "C": "Suspicious moles, lesions, or lumps, or skin breakdown",
+      "D": "Sweat and oil gland atrophy"
+    },
+    "correct": "C",
+    "explanation": "Suspicious moles, lesions, lumps, skin breakdown, or rashes are critical integumentary findings needing provider notification, unlike expected aging changes like dryness."
+  },
+  {
+    "question": "Chronic Obstructive Pulmonary Disease (COPD) is commonly caused by:",
+    "options": {
+      "A": "Aging alone without other risk factors",
+      "B": "Prostate enlargement",
+      "C": "Hearing loss",
+      "D": "A smoking history"
+    },
+    "correct": "D",
+    "explanation": "COPD is a progressive lung disease commonly linked to a smoking history, causing breathlessness and increasing fall risk in older adults."
+  },
+  {
+    "question": "Nursing management to promote safety in dementia patients includes:",
+    "options": {
+      "A": "Encouraging unsupervised wandering",
+      "B": "Removing environmental hazards and using identification bracelets when appropriate",
+      "C": "Discouraging falls prevention measures",
+      "D": "Avoiding adequate lighting"
+    },
+    "correct": "B",
+    "explanation": "Promoting safety includes removing environmental hazards, preventing falls, ensuring adequate lighting, supervising patients prone to wandering, and using ID bracelets."
+  },
+  {
+    "question": "Malnutrition in older adults can result from:",
+    "options": {
+      "A": "Overuse of antioxidants",
+      "B": "Healthy gut motility",
+      "C": "Excessive physical activity",
+      "D": "Poor appetite, dental problems, or chronic illness"
+    },
+    "correct": "D",
+    "explanation": "Malnutrition results from poor appetite, dental problems, or chronic illness, increasing vulnerability to infection and delaying wound healing."
+  },
+  {
+    "question": "Presbycusis refers to:",
+    "options": {
+      "A": "Age-related vision loss",
+      "B": "Age-related hearing decline affecting communication and social interaction",
+      "C": "Enlargement of the prostate",
+      "D": "Bone density loss"
+    },
+    "correct": "B",
+    "explanation": "Presbycusis is age-related hearing decline that affects communication and social interaction, a common sensory change in older adults."
+  },
+  {
+    "question": "Which field is a medical specialty focused on diagnosis, prevention, and treatment of disease in older people?",
+    "options": {
+      "A": "Gerontology",
+      "B": "Geriatrics",
+      "C": "Gerontological nursing",
+      "D": "Psychogeriatrics"
+    },
+    "correct": "B",
+    "explanation": "Geriatrics is the medical specialty dealing with disease prevention, diagnosis, and treatment in older people, unlike gerontology's broader multidisciplinary scope."
+  },
+  {
+    "question": "Regarding physical activity and pain in older adults, nurses should reassure patients that:",
+    "options": {
+      "A": "Pain always requires hospitalization",
+      "B": "Pain is a normal, unavoidable part of aging",
+      "C": "Pain is not a normal part of aging and can be effectively treated",
+      "D": "Physical activity should be avoided entirely"
+    },
+    "correct": "C",
+    "explanation": "Nurses should reassure older adults that pain is not considered a normal part of aging and can be effectively treated to maintain activity."
+  },
+  {
+    "question": "Hypertension in older adults is significant because it is:",
+    "options": {
+      "A": "A major risk factor for stroke and heart disease",
+      "B": "Unrelated to arterial stiffening",
+      "C": "Irrelevant to stroke risk",
+      "D": "Only a concern in younger adults"
+    },
+    "correct": "A",
+    "explanation": "Hypertension results from arterial stiffening and is a major risk factor for stroke and heart disease, common among aged individuals."
+  },
+  {
+    "question": "Holistic Care in aged care management addresses:",
+    "options": {
+      "A": "Only medication management",
+      "B": "Physical, psychological, social, cultural, and spiritual needs together",
+      "C": "Only family concerns",
+      "D": "Only physical symptoms"
+    },
+    "correct": "B",
+    "explanation": "Holistic Care addresses physical, psychological, social, cultural, and spiritual needs together, recognizing the whole person rather than isolated symptoms."
+  },
+  {
+    "question": "Among socio-cultural factors, which most directly determines resources available for family health decisions?",
+    "options": {
+      "A": "Employment",
+      "B": "Culture",
+      "C": "Religion",
+      "D": "Socioeconomic status"
+    },
+    "correct": "D",
+    "explanation": "Socioeconomic status determines resources available, impacting nutrition and healthcare practices, a key socio-cultural factor shaping family functioning for the aged."
+  },
+  {
+    "question": "Cataracts and glaucoma are common causes of:",
+    "options": {
+      "A": "Hearing decline in aged adults",
+      "B": "Joint degeneration",
+      "C": "Visual impairment in older adults",
+      "D": "Prostate enlargement"
+    },
+    "correct": "C",
+    "explanation": "Cataracts and glaucoma are common causes of visual impairment in older adults if left untreated, affecting safety and independence."
+  },
+  {
+    "question": "Which age range characterizes the 'Young-Old' category?",
+    "options": {
+      "A": "75-84 years",
+      "B": "60-74 years",
+      "C": "85+ years",
+      "D": "50-59 years"
+    },
+    "correct": "B",
+    "explanation": "Young-Old spans 60-74 years, a group generally active, independent, and relatively healthy with only minor age-related changes."
+  },
+  {
+    "question": "Continuity of Care in aged care management involves:",
+    "options": {
+      "A": "Isolating patients in one facility permanently",
+      "B": "Changing caregivers frequently for variety",
+      "C": "Maintaining consistent, coordinated care across different settings and over time",
+      "D": "Avoiding any care coordination"
+    },
+    "correct": "C",
+    "explanation": "Continuity of Care means maintaining consistent, coordinated care across different settings and over time, ensuring smooth transitions and ongoing support."
+  },
+  {
+    "question": "In the SPICES tool, 'S' stands for:",
+    "options": {
+      "A": "Safety concerns",
+      "B": "Skin breakdown",
+      "C": "Sleep Disorders",
+      "D": "Social isolation"
+    },
+    "correct": "C",
+    "explanation": "'S' in SPICES stands for Sleep Disorders, one of the common problem areas assessed to identify frequent needs in older adults."
+  },
+  {
+    "question": "A critical reproductive system finding requiring immediate notification in females is:",
+    "options": {
+      "A": "Atrophy of the uterus",
+      "B": "Decreased estrogen levels",
+      "C": "Vaginal dryness",
+      "D": "Vaginal bleeding or a breast lump"
+    },
+    "correct": "D",
+    "explanation": "Vaginal bleeding or a breast lump are critical unexpected findings requiring notification, distinct from expected ageing changes like dryness and atrophy."
+  },
+  {
+    "question": "Osteoporosis increases the risk of:",
+    "options": {
+      "A": "Hearing loss",
+      "B": "Enlarged prostate",
+      "C": "Fractures due to reduced bone density",
+      "D": "Vision impairment"
+    },
+    "correct": "C",
+    "explanation": "Osteoporosis is reduced bone density that increases the risk of fractures, especially in the hip, spine, and wrist."
+  },
+  {
+    "question": "Osteoarthritis presents with which characteristic feature?",
+    "options": {
+      "A": "Vaginal bleeding",
+      "B": "Hemoptysis",
+      "C": "Hearing decline",
+      "D": "Joint pain and stiffness from cartilage degeneration, most common in weight-bearing joints"
+    },
+    "correct": "D",
+    "explanation": "Osteoarthritis is degeneration of joint cartilage causing pain and stiffness, most common in weight-bearing joints such as the hip, spine, and wrist."
+  },
+  {
+    "question": "Which is a stated goal of Home-Based Nursing?",
+    "options": {
+      "A": "Reduce unnecessary hospital admissions and readmissions",
+      "B": "Increase unnecessary hospital admissions",
+      "C": "Avoid rehabilitation support",
+      "D": "Discourage patient independence"
+    },
+    "correct": "A",
+    "explanation": "Home-Based Nursing goals include reducing unnecessary hospital admissions and readmissions, supporting rehabilitation, and promoting independence and well-being."
+  },
+  {
+    "question": "A critical immune system finding requiring notification is:",
+    "options": {
+      "A": "Redness, warmth, tenderness, fever, or other signs of infection",
+      "B": "Decreased core temperature elevation",
+      "C": "Normal immune ageing",
+      "D": "Decreased thymus size"
+    },
+    "correct": "A",
+    "explanation": "Redness, warmth, tenderness, fever, or other infection signs are critical immune system findings, important since older adults may show blunted fever response."
+  },
+  {
+    "question": "An expected cardiovascular finding in the aged is:",
+    "options": {
+      "A": "Walls of blood vessels thicken and lose elasticity",
+      "B": "Decreased renal perfusion",
+      "C": "New onset of chest pain",
+      "D": "Hemoptysis"
+    },
+    "correct": "A",
+    "explanation": "Expected cardiovascular ageing includes blood vessel walls thickening and losing elasticity, with narrowed vessels and decreased peripheral circulation."
+  },
+  {
+    "question": "An expected integumentary finding in ageing is:",
+    "options": {
+      "A": "Suspicious moles or lesions",
+      "B": "Decreased elasticity of skin, thinning and greying hair",
+      "C": "Skin breakdown",
+      "D": "New rashes"
+    },
+    "correct": "B",
+    "explanation": "Expected integumentary changes include decreased skin elasticity, slower nail growth, thinning/greying hair, and changes in pigmentation like age spots."
+  },
+  {
+    "question": "An expected gastrointestinal finding in ageing is:",
+    "options": {
+      "A": "Unintended weight loss",
+      "B": "Black stool",
+      "C": "Decreased gut motility and salivary/gastric secretions",
+      "D": "Blood in stool"
+    },
+    "correct": "C",
+    "explanation": "Expected GI ageing changes include decreased gut motility, decreased salivary and gastric secretions, impaired rectal sensation, and hemorrhoids."
+  },
+  {
+    "question": "Assuming all older people are forgetful or unable to learn new skills is an example of:",
+    "options": {
+      "A": "Discrimination",
+      "B": "Retirement bias",
+      "C": "Stereotyping",
+      "D": "Prejudice"
+    },
+    "correct": "C",
+    "explanation": "This is stereotyping \u2014 making broad assumptions about all older adults based on age, rather than holding a negative belief (prejudice) or acting unfairly (discrimination)."
+  },
+  {
+    "question": "An example of a modification to a 'modified living environment' for the aged is:",
+    "options": {
+      "A": "Removing all furniture",
+      "B": "Adding more clutter for familiarity",
+      "C": "Lowering all light levels",
+      "D": "Installing grab bars, elevated toilet seats, and good lighting while removing rugs"
+    },
+    "correct": "D",
+    "explanation": "Modifications include grab bars, elevated toilet seats, good lighting, and removing clutter/rugs throughout the home to promote safety and independence."
+  },
+  {
+    "question": "Promotion of Independence in aged care encourages:",
+    "options": {
+      "A": "Avoidance of rehabilitation",
+      "B": "Maximum dependence on caregivers",
+      "C": "Self-care and maximum functional ability to prevent unnecessary dependence",
+      "D": "Complete withdrawal from daily activities"
+    },
+    "correct": "C",
+    "explanation": "This principle encourages self-care and maximum functional ability, preventing unnecessary dependence rather than fostering reliance on caregivers for all tasks."
+  },
+  {
+    "question": "Social isolation in older adults is considered important because it can lead to:",
+    "options": {
+      "A": "Negative impacts on health, quality of life, and even death of family members",
+      "B": "Improved quality of life",
+      "C": "Better community engagement automatically",
+      "D": "Increased independence only"
+    },
+    "correct": "A",
+    "explanation": "Social isolation impacts a person's health and quality of life and can occur due to death of family/friends or loss of co-workers through retirement."
+  },
+  {
+    "question": "Regarding psychosocial well-being, nurses should recognize that aging individuals:",
+    "options": {
+      "A": "No longer have sexual needs",
+      "B": "Should avoid all social interaction",
+      "C": "Have no need for community resources",
+      "D": "Continue to have sexual needs that should be assessed and integrated into care planning"
+    },
+    "correct": "D",
+    "explanation": "Aging individuals continue to have sexual needs, and assessing this aspect allows nurses to integrate it appropriately into the patient's plan of care."
+  },
+  {
+    "question": "The 'Old-Old (Middle-Old)' category covers which age range?",
+    "options": {
+      "A": "60-74 years",
+      "B": "85-94 years",
+      "C": "95+ years",
+      "D": "75-84 years"
+    },
+    "correct": "D",
+    "explanation": "Old-Old (Middle-Old) spans 75-84 years, marked by increased chronic illness incidence and reduced physical strength compared to the Young-Old group."
+  },
+  {
+    "question": "An expected respiratory system finding in the aged is:",
+    "options": {
+      "A": "Hemoptysis",
+      "B": "New vital sign changes",
+      "C": "Labored breathing requiring emergency care",
+      "D": "Decreased lung compliance and increased chest wall rigidity"
+    },
+    "correct": "D",
+    "explanation": "Expected respiratory ageing changes include decreased lung compliance, increased chest wall rigidity, and decreased cough reflex \u2014 not emergency findings."
+  },
+  {
+    "question": "Compared to hospital-based nursing, home-based nursing carries a lower risk of:",
+    "options": {
+      "A": "Family involvement in decisions",
+      "B": "Patient comfort",
+      "C": "Personalized, one-on-one care",
+      "D": "Infections from used needles and exposure to other patients"
+    },
+    "correct": "D",
+    "explanation": "Home-based nursing lowers the risk of infections from used needles and exposure to other patients, unlike hospital settings with multiple patients."
+  },
+  {
+    "question": "To improve communication with a patient with dementia, nurses should:",
+    "options": {
+      "A": "Speak quickly using complex sentences",
+      "B": "Speak slowly, use simple sentences, and avoid arguing with the patient",
+      "C": "Rush responses without allowing time",
+      "D": "Avoid eye contact"
+    },
+    "correct": "B",
+    "explanation": "Nurses should speak slowly and clearly, use simple sentences, allow time for responses, maintain eye contact, and avoid arguing with the patient."
+  },
+  {
+    "question": "To manage confusion and disorientation in dementia patients, nurses should:",
+    "options": {
+      "A": "Reorient frequently to time, place, and person using clocks and calendars",
+      "B": "Change the environment frequently",
+      "C": "Avoid any reorientation efforts",
+      "D": "Discourage familiar routines"
+    },
+    "correct": "A",
+    "explanation": "Management of confusion includes reorienting frequently to time, place, and person, providing clocks and calendars, and maintaining a familiar environment."
+  },
+  {
+    "question": "The Activity Theory of ageing proposes that:",
+    "options": {
+      "A": "Genetics determine satisfaction",
+      "B": "Withdrawing from society increases satisfaction",
+      "C": "Hormones control social engagement",
+      "D": "Remaining active leads to greater life satisfaction"
+    },
+    "correct": "D",
+    "explanation": "Activity Theory holds that remaining socially active and engaged in activities and relationships leads to greater life satisfaction as people grow older."
+  },
+  {
+    "question": "Within the scope of Home-Based Nursing, Health Promotion includes:",
+    "options": {
+      "A": "Only infection screening",
+      "B": "Health education, nutrition counseling, and lifestyle modification",
+      "C": "Only curative treatments",
+      "D": "Only medication administration"
+    },
+    "correct": "B",
+    "explanation": "Health Promotion within the scope of home-based nursing includes health education, nutrition counseling, and lifestyle modification to support overall wellness."
+  },
+  {
+    "question": "The Stochastic Theory of Ageing proposes that ageing results from:",
+    "options": {
+      "A": "Social disengagement",
+      "B": "Hormonal changes only",
+      "C": "A predetermined genetic timetable",
+      "D": "Accumulated random damage to cells, tissues, and organs"
+    },
+    "correct": "D",
+    "explanation": "Stochastic theory holds that ageing occurs from random damage accumulating in cells, tissues, and organs over time, not from a fixed biological schedule."
+  },
+  {
+    "question": "Which is a common assessment question used in cognitive assessment of dementia?",
+    "options": {
+      "A": "What is your favorite color?",
+      "B": "What is your name?",
+      "C": "What is your blood type?",
+      "D": "Where did you go to school?"
+    },
+    "correct": "B",
+    "explanation": "'What is your name?' along with 'Where are you now?', 'What day is today?', and recalling objects after five minutes are common cognitive assessment questions."
+  },
+  {
+    "question": "The Person-Environment Fit Theory holds that successful ageing depends on:",
+    "options": {
+      "A": "Avoiding all social contact",
+      "B": "The fit between a person's abilities and their environment",
+      "C": "Genetic factors alone",
+      "D": "Hormone levels"
+    },
+    "correct": "B",
+    "explanation": "This theory states successful ageing depends on the fit between a person's abilities and their environment, guiding nurses toward individualized care."
+  },
+  {
+    "question": "A critical genitourinary finding requiring notification includes:",
+    "options": {
+      "A": "Decreased bladder capacity",
+      "B": "Normal fewer nephrons",
+      "C": "Reduced renal perfusion as baseline",
+      "D": "New difficulties with urination such as frequency, urgency, incontinence, retention, or pain"
+    },
+    "correct": "D",
+    "explanation": "New difficulties with urination \u2014 frequency, urgency, incontinence, hesitation, retention, or pain \u2014 represent unexpected findings requiring provider notification."
+  },
+  {
+    "question": "Prevention and Health Promotion as a principle emphasizes:",
+    "options": {
+      "A": "Early detection, screening, and health education to prevent illness and complications",
+      "B": "Treating complications after they occur only",
+      "C": "Avoiding all screening programs",
+      "D": "Ignoring disability risks"
+    },
+    "correct": "A",
+    "explanation": "This principle emphasizes early detection, screening, and health education to prevent illness, disability, and complications before they fully develop."
+  },
+  {
+    "question": "Which hormones are highlighted as important in the Neuroendocrine Theory of ageing?",
+    "options": {
+      "A": "Estrogen, melatonin, growth hormone, cortisol",
+      "B": "Insulin, glucagon, thyroxine",
+      "C": "Serotonin, histamine, prostaglandin",
+      "D": "Adrenaline, noradrenaline, dopamine"
+    },
+    "correct": "A",
+    "explanation": "The Neuroendocrine Theory highlights estrogen, melatonin, growth hormone, and cortisol as hormones whose changing production contributes to the ageing process."
+  },
+  {
+    "question": "Falls and Fractures in older adults are often caused by:",
+    "options": {
+      "A": "Reduced medication use",
+      "B": "Improved vision",
+      "C": "Strong bone density",
+      "D": "Environmental hazards and instability leading to injury"
+    },
+    "correct": "D",
+    "explanation": "Falls and fractures result from instability, environmental hazards, poor vision, muscle weakness \u2014 a leading cause of injury in the aged."
+  },
+  {
+    "question": "In the Moderate Stage of dementia, a common sign is:",
+    "options": {
+      "A": "Confusion about time and place, personality changes, and wandering",
+      "B": "Mild word-finding difficulty",
+      "C": "Mild forgetfulness only",
+      "D": "Complete inability to communicate"
+    },
+    "correct": "A",
+    "explanation": "Moderate-stage signs include confusion about time/place, difficulty recognizing familiar people, poor judgment, personality changes, mood swings, and wandering."
+  },
+  {
+    "question": "An expected reproductive system finding in aging males is:",
+    "options": {
+      "A": "Vaginal bleeding",
+      "B": "Erectile dysfunction",
+      "C": "Decreased T-cell function only",
+      "D": "Breast lump"
+    },
+    "correct": "B",
+    "explanation": "Expected male reproductive ageing changes include erectile dysfunction, while vaginal bleeding and breast lumps are critical findings requiring notification in females."
+  },
+  {
+    "question": "An expected genitourinary finding in ageing is:",
+    "options": {
+      "A": "New urinary retention",
+      "B": "Unexpected falls",
+      "C": "Hesitancy and urgency as new symptoms",
+      "D": "Decreased bladder capacity and renal perfusion"
+    },
+    "correct": "D",
+    "explanation": "Expected GU ageing changes include decreased bladder capacity, fewer nephrons, and decreased renal perfusion, which differ from new unexpected symptoms."
+  },
+  {
+    "question": "Ageing theories are generally grouped into which three broad categories?",
+    "options": {
+      "A": "Medical, Nursing, Social",
+      "B": "Genetic, Environmental, Social",
+      "C": "Physical, Mental, Emotional",
+      "D": "Biological, Psychological, Sociological"
+    },
+    "correct": "D",
+    "explanation": "Gerontology classifies ageing theories into Biological, Psychological, and Sociological Theories of Ageing, each explaining different dimensions of the ageing process."
+  },
+  {
+    "question": "Erikson's psychosocial stage relevant to older adults is called:",
+    "options": {
+      "A": "Identity vs. Role Confusion",
+      "B": "Generativity vs. Stagnation",
+      "C": "Trust vs. Mistrust",
+      "D": "Integrity vs. Despair"
+    },
+    "correct": "D",
+    "explanation": "Erikson's Integrity vs. Despair stage describes how older adults evaluate their life achievements, resolving toward either satisfaction/integrity or despair/regret."
+  },
+  {
+    "question": "An expected musculoskeletal finding in ageing is:",
+    "options": {
+      "A": "Sudden unilateral weakness",
+      "B": "Facial drooping",
+      "C": "Loss of muscle mass and strength, decreased bone density",
+      "D": "Slurred speech"
+    },
+    "correct": "C",
+    "explanation": "Expected musculoskeletal ageing includes loss of muscle mass and strength, decreased bone density, and joint changes \u2014 not stroke-like symptoms."
+  },
+  {
+    "question": "According to the WHO, older adults are defined as those aged:",
+    "options": {
+      "A": "70 and older",
+      "B": "65 and older",
+      "C": "55 and older",
+      "D": "60 and older"
+    },
+    "correct": "D",
+    "explanation": "WHO defines older adults as 60 years and older, though many developed economies use 65 as their threshold instead."
+  },
+  {
+    "question": "Which is listed as a risk factor for dementia?",
+    "options": {
+      "A": "Advanced age and hypertension",
+      "B": "Low cholesterol",
+      "C": "Young age",
+      "D": "High physical activity"
+    },
+    "correct": "A",
+    "explanation": "Risk factors for dementia include advanced age, family history, hypertension, diabetes mellitus, smoking, obesity, stroke, and physical inactivity."
+  },
+  {
+    "question": "Which is an example of non-pharmacological management of dementia?",
+    "options": {
+      "A": "Cognitive stimulation therapy and structured daily routines",
+      "B": "Antihypertensive medication",
+      "C": "Surgical intervention",
+      "D": "Antibiotic therapy"
+    },
+    "correct": "A",
+    "explanation": "Non-pharmacological management includes cognitive stimulation therapy, memory aids, reality orientation, physical exercise, social engagement, and structured daily routines."
+  },
+  {
+    "question": "Biological theories of ageing are divided into which two subtypes?",
+    "options": {
+      "A": "Genetic and Environmental",
+      "B": "Internal and External",
+      "C": "Cellular and Hormonal",
+      "D": "Stochastic and Nonstochastic"
+    },
+    "correct": "D",
+    "explanation": "Biological theories split into Stochastic (random damage) and Nonstochastic (predetermined/programmed) theories, explaining ageing through different underlying mechanisms."
+  },
+  {
+    "question": "Cultural Sensitivity in aged care management requires:",
+    "options": {
+      "A": "Respecting cultural, religious, and personal health beliefs in care delivery",
+      "B": "Ignoring personal beliefs for efficiency",
+      "C": "Avoiding discussion of culture entirely",
+      "D": "Imposing one standard belief system on all patients"
+    },
+    "correct": "A",
+    "explanation": "Cultural Sensitivity means respecting the privacy, cultural, religious, and personal beliefs of older adults when delivering individualized care."
+  },
+  {
+    "question": "A key professional qualification required before practicing home-based nursing in Ghana is:",
+    "options": {
+      "A": "A driving license only",
+      "B": "A business permit only",
+      "C": "No qualification needed",
+      "D": "A valid professional nursing license"
+    },
+    "correct": "D",
+    "explanation": "Nurses must be qualified and licensed, possess a valid professional practicing license, and be registered with the Nursing and Midwifery Council of Ghana."
+  },
+  {
+    "question": "Frontotemporal Dementia primarily affects which brain regions?",
+    "options": {
+      "A": "Occipital and parietal lobes",
+      "B": "Cerebellum only",
+      "C": "Frontal and temporal lobes",
+      "D": "Brainstem only"
+    },
+    "correct": "C",
+    "explanation": "Frontotemporal Dementia affects the frontal and temporal lobes of the brain, differing from Alzheimer's broader pattern of damage."
+  },
+  {
+    "question": "The Disengagement Theory proposes that ageing involves:",
+    "options": {
+      "A": "Increased social participation",
+      "B": "Hormonal rebalancing",
+      "C": "A gradual withdrawal from society and social roles",
+      "D": "Permanent employment continuation"
+    },
+    "correct": "C",
+    "explanation": "Disengagement Theory states ageing involves a gradual, mutual withdrawal from society and social roles, differing from Activity Theory's emphasis on continued engagement."
+  },
+  {
+    "question": "Retirement can impact older adults by causing:",
+    "options": {
+      "A": "Loss of daily interaction with co-workers and loss of work-role identity",
+      "B": "Improved physical health automatically",
+      "C": "Mandatory social isolation by law",
+      "D": "Increased income immediately"
+    },
+    "correct": "A",
+    "explanation": "Retirement, alongside physiological changes, can cause loss of daily interaction with co-workers and a loss of identity tied to one's work role."
+  },
+  {
+    "question": "The Programmed Theory of ageing proposes that:",
+    "options": {
+      "A": "Hormones are unaffected by age",
+      "B": "Free radicals cause random cell damage",
+      "C": "Social roles determine lifespan",
+      "D": "Cells have a limited lifespan determined by genetics"
+    },
+    "correct": "D",
+    "explanation": "Programmed Theory proposes cells have a limited lifespan, with ageing controlled by the body's genes and biological mechanisms rather than random damage."
+  },
+  {
+    "question": "In the SPICES tool, 'C' stands for:",
+    "options": {
+      "A": "Cognition testing only",
+      "B": "Caregiver stress",
+      "C": "Constipation",
+      "D": "Confusion"
+    },
+    "correct": "D",
+    "explanation": "'C' in SPICES stands for Confusion, prompting assessment of cognitive status as part of identifying frequent needs in older adults."
+  },
+  {
+    "question": "Who introduced the term 'ageism' and in what year?",
+    "options": {
+      "A": "Robert N. Butler, 1969",
+      "B": "Sigmund Freud, 1945",
+      "C": "Carl Jung, 1960",
+      "D": "Erik Erikson, 1950"
+    },
+    "correct": "A",
+    "explanation": "Robert N. Butler introduced 'ageism' in 1969 to describe negative attitudes and discrimination directed toward older adults."
+  },
+  {
+    "question": "Under the Gene/Biological Clock Theory, telomeres function to:",
+    "options": {
+      "A": "Protect chromosome ends and shorten with each cell division",
+      "B": "Produce hormones",
+      "C": "Regulate the immune system",
+      "D": "Cause free radical damage"
+    },
+    "correct": "A",
+    "explanation": "Telomeres are protective chromosome-end structures that shorten with each cell division, eventually limiting further division \u2014 a key mechanism in this theory."
+  },
+  {
+    "question": "Disease Prevention within Home-Based Nursing's scope includes:",
+    "options": {
+      "A": "Only rehabilitation services",
+      "B": "Only family counseling",
+      "C": "Immunization, screening and early detection, infection prevention",
+      "D": "Only curative medication care"
+    },
+    "correct": "C",
+    "explanation": "Disease Prevention includes immunization, screening and early detection, and infection prevention \u2014 distinct from Health Promotion and Curative Care."
+  },
+  {
+    "question": "The Continuity Theory of ageing suggests that older adults:",
+    "options": {
+      "A": "Maintain consistent personality, values, and behavior patterns throughout life",
+      "B": "Abandon prior habits entirely",
+      "C": "Must adopt new roles constantly",
+      "D": "Experience random behavioral change"
+    },
+    "correct": "A",
+    "explanation": "Continuity Theory holds that people maintain consistent personality, values, and behavior patterns throughout life, using familiar coping mechanisms into old age."
+  },
+  {
+    "question": "Jung's Theory of Individualism focuses on how individuals:",
+    "options": {
+      "A": "Avoid all social roles",
+      "B": "Disengage from society entirely",
+      "C": "Adapt to life changes and maintain psychological well-being in old age",
+      "D": "Reject reminiscence therapy"
+    },
+    "correct": "C",
+    "explanation": "Jung's theory explains how successful ageing involves adapting to life changes while maintaining psychological well-being, with self-reflection as a key adaptation example."
+  },
+  {
+    "question": "In the Early Stage of dementia, a common sign is:",
+    "options": {
+      "A": "Severe memory loss",
+      "B": "Complete dependence on caregivers",
+      "C": "Loss of mobility",
+      "D": "Forgetfulness, memory loss, and difficulty finding words"
+    },
+    "correct": "D",
+    "explanation": "Early-stage signs include forgetfulness, memory loss, difficulty remembering recent events, misplacing objects, and difficulty finding words."
+  }
+]

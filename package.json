@@ -1,0 +1,31 @@
+{
+  "name": "quizzap",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "import-questions": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/import-questions.ts dotenv_config_path=.env.local",
+    "seed-quiz": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/seed-quiz.ts dotenv_config_path=.env.local",
+    "smoke-test": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/smoke-test-v2.ts dotenv_config_path=.env.local"
+  },
+  "dependencies": {
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "node-appwrite": "^29.0.0",
+    "appwrite": "^27.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "ts-node": "^10.9.0",
+    "dotenv": "^16.4.5",
+    "cross-env": "^7.0.3",
+    "playwright": "^1.48.0"
+  }
+}

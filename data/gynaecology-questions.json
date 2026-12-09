@@ -1,0 +1,1322 @@
+[
+  {
+    "question": "In the indifferent stage of genital development, both male and female embryos initially have:",
+    "options": {
+      "A": "Only mesonephric (Wolffian) ducts",
+      "B": "Only paramesonephric (Mullerian) ducts",
+      "C": "Two pairs of genital ducts: mesonephric and paramesonephric",
+      "D": "No genital ducts at all"
+    },
+    "correct": "C",
+    "explanation": "Initially, both male and female embryos have two pairs of genital ducts: mesonephric (Wolffian) ducts and paramesonephric (Mullerian) ducts."
+  },
+  {
+    "question": "In the presence of testosterone and antimullerian hormone (mullerian inhibiting substance), the:",
+    "options": {
+      "A": "Paramesonephric ducts develop into the main genital ducts of the male",
+      "B": "Mesonephric ducts regress completely in the male",
+      "C": "Female genital tract develops normally",
+      "D": "Paramesonephric ducts form the uterus in the male"
+    },
+    "correct": "A",
+    "explanation": "In the presence of testosterone and antimullerian hormone, the mesonephric (not paramesonephric) ducts develop into the main genital ducts of the male."
+  },
+  {
+    "question": "The urogenital sinus is formed by:",
+    "options": {
+      "A": "Fusion of the mesonephric ducts only",
+      "B": "The lower part of the combined duct projecting into the urogenital sinus to make contact with each other anteriorly",
+      "C": "The upper part of the paramesonephric duct",
+      "D": "Cranial vertical parts of the genital ducts"
+    },
+    "correct": "B",
+    "explanation": "The lower part of the combined duct runs lateral to the mesonephric duct, projects into the urogenital sinus, and contacts the opposite side anteriorly, forming a small swelling called the sinus tubercle."
+  },
+  {
+    "question": "The first two parts of the vagina to develop fuse with their partner from the opposite side to form:",
+    "options": {
+      "A": "The ovaries",
+      "B": "The body of the uterus and cervix",
+      "C": "The fallopian tubes",
+      "D": "The hymen only"
+    },
+    "correct": "B",
+    "explanation": "The first two parts fuse with their partner from the opposite side to form the body of the uterus and cervix, with the caudal vertical part forming the vagina."
+  },
+  {
+    "question": "The sino-vaginal bulbs, which later form the vaginal plate, arise from the:",
+    "options": {
+      "A": "Urogenital sinus",
+      "B": "Mesonephric duct",
+      "C": "Ovary",
+      "D": "Fallopian tube"
+    },
+    "correct": "A",
+    "explanation": "Shortly after the fused paramesonephric ducts contact the urogenital sinus, two solid swellings grow out from the urogenital sinus and form the sino-vaginal bulbs (vaginal plate)."
+  },
+  {
+    "question": "By which week of development is the lumen of the vagina entirely canalized, according to the embryology notes?",
+    "options": {
+      "A": "5th week",
+      "B": "9th week",
+      "C": "13th week",
+      "D": "Fifth month"
+    },
+    "correct": "D",
+    "explanation": "By the fifth month, the vaginal plate is entirely canalized, with the lumen of the vagina separated from the urogenital sinus by a thin tissue plate called the hymen."
+  },
+  {
+    "question": "The mesonephric duct remnant that may be found in the wall of the uterus or vagina later in life is known as:",
+    "options": {
+      "A": "Gartner cyst",
+      "B": "Bartholin cyst",
+      "C": "Nabothian cyst",
+      "D": "Skene duct cyst"
+    },
+    "correct": "A",
+    "explanation": "The mesonephric duct normally disappears except for a small lower portion that may be found in the wall of the uterus or vagina, which may form a Gartner cyst."
+  },
+  {
+    "question": "Absence of both fallopian tubes, which may be associated with absence of some part of the uterus and vagina, is an anomaly arising from the:",
+    "options": {
+      "A": "Caudal (lower) part of the mullerian duct",
+      "B": "Cranial (upper) parts of the mullerian duct",
+      "C": "Urogenital sinus only",
+      "D": "Ovary"
+    },
+    "correct": "B",
+    "explanation": "The cranial (upper) parts of the mullerian duct form the fallopian tube, so anomalies here may cause absence of both tubes with associated uterine/vaginal absence."
+  },
+  {
+    "question": "Duplication of the ostium is an anomaly that can occur at the:",
+    "options": {
+      "A": "Caudal vertical part of the mullerian duct",
+      "B": "Cranial parts of the mullerian duct forming the fallopian tube",
+      "C": "Lower part of the vagina",
+      "D": "Hymen"
+    },
+    "correct": "B",
+    "explanation": "Duplication of the ostium is listed among anomalies that may occur at the cranial parts of the mullerian duct, which forms the fallopian tube."
+  },
+  {
+    "question": "A uterus didelphys results from:",
+    "options": {
+      "A": "Complete fusion of the mullerian duct resulting in double uterus",
+      "B": "Failure of development of one side of the mullerian duct",
+      "C": "Incomplete resolution of the utero-vaginal septum",
+      "D": "Complete absence of the uterus"
+    },
+    "correct": "A",
+    "explanation": "Uterus didelphys results from complete failure of fusion of the mullerian duct, resulting in a double uterus, each with its own cervix, and the cervix may open into a double or single vagina."
+  },
+  {
+    "question": "A uterus unicornis (unicornuate uterus) results from:",
+    "options": {
+      "A": "Complete fusion of the mullerian duct",
+      "B": "Failure of development of one side of the mullerian duct",
+      "C": "Incomplete fusion of the upper mullerian duct",
+      "D": "Abnormalities of the vagina and kidneys"
+    },
+    "correct": "B",
+    "explanation": "Uterus unicornis (unicornuate uterus) results from failure of development of one side of the mullerian duct, unlike didelphys which results from complete fusion failure."
+  },
+  {
+    "question": "A uterus bicornis (bicornuate uterus) results from:",
+    "options": {
+      "A": "Complete absence of the uterus",
+      "B": "Incomplete fusion of the upper part of the mullerian duct",
+      "C": "Failure of development of one side of the mullerian duct",
+      "D": "Incomplete resolution of the utero-vaginal septum"
+    },
+    "correct": "B",
+    "explanation": "Uterus bicornis (bicornuate uterus) results from incomplete fusion of the upper part of the mullerian duct, distinct from unicornuate (one-sided failure) and didelphys (complete non-fusion)."
+  },
+  {
+    "question": "Agenesis of the uterus (complete absence) is usually associated with abnormalities of the:",
+    "options": {
+      "A": "Vagina and kidneys",
+      "B": "Fallopian tubes only",
+      "C": "Ovaries only",
+      "D": "Cervix only"
+    },
+    "correct": "A",
+    "explanation": "Agenesis of the uterus is complete absence of the uterus and is usually associated with abnormalities of the vagina and kidneys."
+  },
+  {
+    "question": "A septate uterus results from:",
+    "options": {
+      "A": "Complete fusion of the mullerian duct",
+      "B": "Incomplete resolution of the utero-vaginal septum",
+      "C": "Absence of one tube",
+      "D": "Failure of canalization of the vaginal plate"
+    },
+    "correct": "B",
+    "explanation": "A septate uterus results from incomplete resolution of the utero-vaginal septum, a different mechanism from didelphys, unicornuate, or bicornuate anomalies."
+  },
+  {
+    "question": "A longitudinal vaginal septum results from:",
+    "options": {
+      "A": "Failed fusion of sinovaginal bulbs or mullerian ducts",
+      "B": "Incomplete canalization of the vaginal plate",
+      "C": "Failure of fusion with the urogenital sinus",
+      "D": "Fibrous tissue defect in the urogenital sinus"
+    },
+    "correct": "A",
+    "explanation": "A longitudinal vaginal septum results from failed fusion of sinovaginal bulbs or mullerian ducts, distinct from a transverse septum's cause (incomplete canalization)."
+  },
+  {
+    "question": "A transverse vaginal septum results from:",
+    "options": {
+      "A": "Failed fusion of sinovaginal bulbs",
+      "B": "Incomplete canalization of the vaginal plate",
+      "C": "Vaginal agenesis",
+      "D": "Fibrous tissue defect in the urogenital sinus"
+    },
+    "correct": "B",
+    "explanation": "A transverse vaginal septum results from incomplete canalization of the vaginal plate, differing from the longitudinal septum's cause of failed bulb/duct fusion."
+  },
+  {
+    "question": "Vaginal atresia is defined as:",
+    "options": {
+      "A": "Absence of the upper vagina only",
+      "B": "The lower portion of the vagina being made of fibrous tissue as a result of a defect in the urogenital sinus",
+      "C": "Duplication of the vaginal canal",
+      "D": "A thin membrane covering the cervix"
+    },
+    "correct": "B",
+    "explanation": "Vaginal atresia is when the lower portion of the vagina is made of fibrous tissues as a result of a defect in the urogenital sinus."
+  },
+  {
+    "question": "Which is NOT listed as one of the four basic types of hymen abnormalities?",
+    "options": {
+      "A": "Imperforate",
+      "B": "Septate",
+      "C": "Annular/crescent",
+      "D": "Bicornuate"
+    },
+    "correct": "D",
+    "explanation": "The four basic hymen types/variations listed are imperforate, septate, annular/crescent (commonest and normal type), and cribriform; bicornuate refers to a uterine anomaly, not the hymen."
+  },
+  {
+    "question": "Imperforate hymen at birth typically presents clinically due to:",
+    "options": {
+      "A": "Maternal estrogen stimulation causing mucus or hydrocolpos/mucocolpos",
+      "B": "Testosterone exposure in utero",
+      "C": "A fibrous transverse septum",
+      "D": "Absence of the vaginal plate"
+    },
+    "correct": "A",
+    "explanation": "At birth, maternal estrogen stimulation leads to significant fluid accumulating behind the hymen, resulting in hydrocolpos or mucocolpos, usually asymptomatic and resolving spontaneously with withdrawal of maternal estrogen."
+  },
+  {
+    "question": "Imperforate hymen presenting after menarche classically causes:",
+    "options": {
+      "A": "Primary amenorrhea with cyclical/monthly pelvic pain, hematocolpos, and hematometra",
+      "B": "Immediate heavy menstrual flow",
+      "C": "Permanent infertility with no symptoms",
+      "D": "Painless vaginal discharge only"
+    },
+    "correct": "A",
+    "explanation": "After menarche, imperforate hymen presents with cyclical/monthly pelvic pain and primary amenorrhea, due to trapped menstrual blood causing hematocolpos, hematometra, or hematosalpinx."
+  },
+  {
+    "question": "The treatment for imperforate hymen is:",
+    "options": {
+      "A": "Oral antibiotics",
+      "B": "Hymenectomy using a cruciate incision",
+      "C": "Hormone replacement therapy only",
+      "D": "Vaginal pessary insertion"
+    },
+    "correct": "B",
+    "explanation": "Treatment of imperforate hymen is hymenectomy using a cruciate incision, relieving the obstruction and allowing menstrual flow and secretions to drain."
+  },
+  {
+    "question": "Which is listed as a defect of the clitoris?",
+    "options": {
+      "A": "Labial hypertrophy",
+      "B": "Clitoromegaly, bifid clitoris/clitoral duplication, clitoral cyst, or clitoral agenesis",
+      "C": "Vaginal septum",
+      "D": "Imperforate hymen"
+    },
+    "correct": "B",
+    "explanation": "Defects of the clitoris listed include clitoromegaly, bifid clitoris/clitoral duplication, clitoral cyst, and clitoral agenesis."
+  },
+  {
+    "question": "Female Genital Mutilation (FGM/FGC) is defined by the WHO as:",
+    "options": {
+      "A": "Any medically indicated genital surgery in women",
+      "B": "Partial or total removal of external female genitalia or other injury to female genital organs for non-medical reasons",
+      "C": "Only clitoral removal performed in hospitals",
+      "D": "A traditional name for episiotomy"
+    },
+    "correct": "B",
+    "explanation": "FGM/FGC is defined as partial or total removal of the external female genitalia or other injury to the female genital organs for non-medical reasons."
+  },
+  {
+    "question": "According to the notes, FGM prevalence in Ghana and Nigeria is approximately:",
+    "options": {
+      "A": "4% and 25% respectively",
+      "B": "50% and 75% respectively",
+      "C": "10% and 15% respectively",
+      "D": "1% and 5% respectively"
+    },
+    "correct": "A",
+    "explanation": "FGM is a violation of the human rights of girls and women, with prevalence in Ghana and Nigeria at age 15 being approximately 4% and 25% respectively."
+  },
+  {
+    "question": "Type I FGM (clitoridectomy) involves:",
+    "options": {
+      "A": "Partial or total removal of the clitoris and/or prepuce",
+      "B": "Partial or total removal of clitoris and labia minora",
+      "C": "Narrowing of the vaginal opening with a covering seal",
+      "D": "Pricking or piercing of the genitals only"
+    },
+    "correct": "A",
+    "explanation": "Type I (Clitoridectomy) involves partial or total removal of the clitoris and/or prepuce, distinct from Type II which also removes labia minora."
+  },
+  {
+    "question": "Type II FGM (vulva excision) involves:",
+    "options": {
+      "A": "Narrowing of the vaginal opening",
+      "B": "Partial or total removal of clitoris and labia minora with or without the labia majora",
+      "C": "Only pricking or incising the genitals",
+      "D": "Removal of the cervix"
+    },
+    "correct": "B",
+    "explanation": "Type II (Vulva excision) is partial or total removal of the clitoris and labia minora, with or without the labia majora."
+  },
+  {
+    "question": "Type III FGM (infibulation) is characterized by:",
+    "options": {
+      "A": "Narrowing of the vaginal opening through creation of a covering seal by cutting and repositioning the labia, with or without removal of clitoris/prepuce",
+      "B": "Removal of the clitoris only",
+      "C": "Pricking of the clitoris",
+      "D": "No physical alteration of the genitals"
+    },
+    "correct": "A",
+    "explanation": "Type III (Infibulation) is the narrowing of the vaginal opening through the creation of a covering seal, formed by cutting and repositioning the labia minora or majora, with or without removal of the clitoris/prepuce."
+  },
+  {
+    "question": "Type IV FGM (unclassified) refers to:",
+    "options": {
+      "A": "Removal of the uterus",
+      "B": "All other harmful procedures for non-medical purposes, e.g. pricking, piercing, scraping, incising, or cauterization",
+      "C": "Infibulation only",
+      "D": "Clitoridectomy only"
+    },
+    "correct": "B",
+    "explanation": "Type IV (Unclassified) refers to injury to the female genitals for non-medical purposes, such as pricking, piercing, scraping, incising, or cauterization."
+  },
+  {
+    "question": "Which is listed as a reason for practicing FGM?",
+    "options": {
+      "A": "Medical treatment of infections",
+      "B": "To maintain chastity before marriage and as initiation into womanhood",
+      "C": "Improving fertility outcomes scientifically",
+      "D": "Reducing risk of cervical cancer"
+    },
+    "correct": "B",
+    "explanation": "Reasons for FGM include cultural practice, initiation into womanhood, maintaining chastity before marriage, peer pressure, increasing male sexual pleasure, and as a prerequisite for family inheritance."
+  },
+  {
+    "question": "An immediate complication of FGM includes:",
+    "options": {
+      "A": "Acquired gynaetresia",
+      "B": "Bleeding, pain, acute urine retention, or death",
+      "C": "Menstrual abnormalities",
+      "D": "Posttraumatic stress disorder"
+    },
+    "correct": "B",
+    "explanation": "Immediate complications of FGM include fear and anxiety, bleeding, pain, wound infection, acute urine retention, and death."
+  },
+  {
+    "question": "An obstetric complication of FGM includes:",
+    "options": {
+      "A": "Acquired gynaetresia",
+      "B": "Increased rate of cesarean section and genital tract lacerations",
+      "C": "Pelvic inflammatory disease",
+      "D": "Infertility"
+    },
+    "correct": "B",
+    "explanation": "Obstetric complications of FGM include increased rate of cesarean section, episiotomy, prolonged labour, genital tract lacerations, postpartum hemorrhage, birth asphyxia, and perinatal death."
+  },
+  {
+    "question": "A gynaecological complication of FGM includes:",
+    "options": {
+      "A": "Acquired gynaetresia and limiting family planning procedures such as IUCD insertion",
+      "B": "Prolonged labour",
+      "C": "Birth asphyxia",
+      "D": "Postpartum hemorrhage"
+    },
+    "correct": "A",
+    "explanation": "Gynaecological complications of FGM include acquired gynaetresia, limitations to family planning procedures (e.g., IUCD insertion), and limits to examination and screening (e.g., Pap smear)."
+  },
+  {
+    "question": "A psychological complication of FGM includes:",
+    "options": {
+      "A": "Perinatal death",
+      "B": "Posttraumatic stress disorder (PTSD), anxiety, and depression",
+      "C": "Pelvic abscess",
+      "D": "Tubal blockage"
+    },
+    "correct": "B",
+    "explanation": "Psychological complications of FGM listed include posttraumatic stress disorder (PTSD), anxiety, and depression."
+  },
+  {
+    "question": "Deinfibulation in the management of FGM refers to:",
+    "options": {
+      "A": "The initial cutting procedure of FGM",
+      "B": "The practice of cutting open the sealed vaginal opening of women who have been infibulated (Type III) to prevent or treat complications",
+      "C": "Hymenectomy",
+      "D": "Clitoral reconstruction surgery"
+    },
+    "correct": "B",
+    "explanation": "Deinfibulation refers to the practice of cutting open the sealed vaginal opening of women infibulated (Type III), to prevent or treat obstetric, sexual, or urological complications."
+  },
+  {
+    "question": "For a pregnant woman who is already infibulated (Type III), antenatal deinfibulation could ideally be performed:",
+    "options": {
+      "A": "Only after delivery",
+      "B": "In early gestation (16-20 weeks)",
+      "C": "Only during active labour",
+      "D": "At term, never before"
+    },
+    "correct": "B",
+    "explanation": "Antenatal deinfibulation could be performed in early gestation (16-20 weeks), or if she presents late in gestation or in labour, it is done when contractions are established."
+  },
+  {
+    "question": "Physiological vaginal discharge is characterized as:",
+    "options": {
+      "A": "Offensive and causing vulva itching",
+      "B": "A scanty milky discharge that is not offensive and does not usually stain undergarments",
+      "C": "Profuse, frothy, and greenish",
+      "D": "Always blood-tinged"
+    },
+    "correct": "B",
+    "explanation": "Physiological discharge is normally a scanty milky vaginal discharge that is not offensive and does not usually stain the undergarment, resulting from vaginal transudates, cervical mucus, and Bartholin's gland secretions."
+  },
+  {
+    "question": "Pathological vaginal discharge is characterized by:",
+    "options": {
+      "A": "Being scanty and milky",
+      "B": "Soiling the undergarment, being offensive, and causing vulva itching",
+      "C": "Occurring only during sex",
+      "D": "Absence of any symptoms"
+    },
+    "correct": "B",
+    "explanation": "Pathological discharge soils the undergarment, is offensive, and causes vulva itching, and may result from infectious or non-infectious causes."
+  },
+  {
+    "question": "Which is NOT listed as a general investigation for vaginal discharge?",
+    "options": {
+      "A": "Vaginal pH",
+      "B": "Gram stain",
+      "C": "Amine test",
+      "D": "Pap smear"
+    },
+    "correct": "D",
+    "explanation": "General investigations for vaginal discharge listed are vaginal pH, Gram stain, vaginal cultures, microscopy analysis of wet mount, and amine test; Pap smear is a cervical cancer screening test, not listed here."
+  },
+  {
+    "question": "Trichomoniasis is caused by:",
+    "options": {
+      "A": "A gram-negative bacterium",
+      "B": "Trichomonas vaginalis, a motile pear-shaped flagellated protozoan",
+      "C": "A fungus",
+      "D": "A spirochete"
+    },
+    "correct": "B",
+    "explanation": "Trichomoniasis is a sexually transmitted infection caused by Trichomonas vaginalis, a motile pear-shaped flagellated protozoan that increases the risk of HIV transmission and acquisition."
+  },
+  {
+    "question": "A classic sign of trichomoniasis seen on examination is:",
+    "options": {
+      "A": "Punched-out ulcers",
+      "B": "Strawberry spots on the cervix and vaginal walls",
+      "C": "Cottage cheese-like discharge",
+      "D": "Painless chancre"
+    },
+    "correct": "B",
+    "explanation": "Signs of trichomoniasis include vaginal redness and strawberry spots on the cervix and vaginal walls, alongside profuse, frothy, greenish, offensive discharge."
+  },
+  {
+    "question": "The characteristic vaginal discharge of trichomoniasis is described as:",
+    "options": {
+      "A": "Thick, white, and cottage cheese-like",
+      "B": "Profuse, frothy, greenish, and offensive",
+      "C": "Scanty and milky",
+      "D": "Fishy-smelling only after sex"
+    },
+    "correct": "B",
+    "explanation": "Trichomoniasis symptoms include profuse, frothy, greenish, offensive vaginal discharge with or without vulva pruritus, dysuria, and swollen painful labia."
+  },
+  {
+    "question": "The treatment for trichomoniasis includes:",
+    "options": {
+      "A": "Oral metronidazole, avoiding unprotected sex during treatment, and treating sexual partners",
+      "B": "Topical clotrimazole only",
+      "C": "Oral ciprofloxacin",
+      "D": "Benzathine penicillin injection"
+    },
+    "correct": "A",
+    "explanation": "Treatment for trichomoniasis is oral metronidazole, avoiding unprotected sex during the treatment period, and concurrent treatment of sex partner(s)."
+  },
+  {
+    "question": "Which is a listed risk factor for vulvovaginal candidiasis?",
+    "options": {
+      "A": "Black race",
+      "B": "Prolonged use of antibiotics, diabetes mellitus, immunosuppressive states, pregnancy, and use of oral contraceptives",
+      "C": "New sexual partner",
+      "D": "Multiple sexual partners"
+    },
+    "correct": "B",
+    "explanation": "Risk factors for VVC include prolonged antibiotic use, diabetes mellitus, immunosuppressive states (e.g. HIV), pregnancy, and use of oral contraceptives; black race and multiple partners are risk factors for bacterial vaginosis instead."
+  },
+  {
+    "question": "A classic symptom of uncomplicated vulvovaginal candidiasis is:",
+    "options": {
+      "A": "Fishy-smelling discharge",
+      "B": "Vulva itching/pruritus with whitish curdy, cheesy discharge",
+      "C": "Painless genital ulcer",
+      "D": "Frothy greenish discharge"
+    },
+    "correct": "B",
+    "explanation": "Symptoms of VVC include vulva itching/pruritus, whitish curdy cheesy discharge, vulva redness, and vulva dysuria."
+  },
+  {
+    "question": "Uncomplicated VVC is defined as occurring in which type of patient?",
+    "options": {
+      "A": "Immunocompromised woman with probable infection with candida albicans",
+      "B": "Non-pregnant woman with sporadic episodes, mild to moderate symptoms, and immunocompetent with candida albicans",
+      "C": "Pregnant woman with recurrent infections",
+      "D": "Any woman regardless of symptom severity"
+    },
+    "correct": "B",
+    "explanation": "Uncomplicated VVC occurs in a non-pregnant woman, with sporadic episodes, mild to moderate symptoms, who is immunocompetent, with probable infection with candida albicans."
+  },
+  {
+    "question": "For uncomplicated VVC, pharmacological management includes:",
+    "options": {
+      "A": "Clotrimazole 1% cream 5g intravaginally for 7 days, or fluconazole 150mg stat",
+      "B": "Oral ciprofloxacin",
+      "C": "Injection benzathine penicillin",
+      "D": "Oral azithromycin"
+    },
+    "correct": "A",
+    "explanation": "Uncomplicated VVC can be treated with topical agents like clotrimazole/miconazole for 7 days, or a single dose of oral fluconazole 150mg stat."
+  },
+  {
+    "question": "Severe complicated vulvovaginal candidiasis is treated with:",
+    "options": {
+      "A": "Topical therapy for 7-10 days or oral fluconazole 150mg stat then 150mg again after 72 hours",
+      "B": "A single dose of metronidazole",
+      "C": "Injection ceftriaxone",
+      "D": "Benzathine penicillin"
+    },
+    "correct": "B",
+    "explanation": "Severe complicated VVC is treated with topical therapy for 7-10 days, or oral fluconazole 150mg stat then 150mg again after 72 hours."
+  },
+  {
+    "question": "Recurrent VVC induction therapy includes:",
+    "options": {
+      "A": "Nystatin 100,000 unit vaginal tablet 1 daily x14 days (uncomplicated) or oral fluconazole 150mg on days 1, 4, 7",
+      "B": "A single dose of oral metronidazole",
+      "C": "Benzathine penicillin injection",
+      "D": "Oral azithromycin single dose"
+    },
+    "correct": "A",
+    "explanation": "Recurrent VVC induction therapy includes nystatin 100,000 unit vaginal tablet 1 daily for 14 days (uncomplicated), or oral fluconazole 150mg on days 1, 4, and 7."
+  },
+  {
+    "question": "Maintenance therapy for recurrent VVC includes:",
+    "options": {
+      "A": "Oral fluconazole 150mg weekly for 6 months",
+      "B": "A single injection of ceftriaxone",
+      "C": "Oral azithromycin weekly",
+      "D": "Metronidazole daily for 6 months"
+    },
+    "correct": "A",
+    "explanation": "Maintenance therapy for recurrent VVC includes oral fluconazole 150mg weekly for six months, with non-fluconazole therapy options for non-albicans VVC."
+  },
+  {
+    "question": "For non-albicans VVC in immunocompromised patients (e.g. HIV), an alternative maintenance option is:",
+    "options": {
+      "A": "Oral azithromycin",
+      "B": "600mg of boric acid in a gelatin capsule vaginally twice daily for 14 days",
+      "C": "Benzathine penicillin",
+      "D": "Oral ciprofloxacin"
+    },
+    "correct": "B",
+    "explanation": "For non-albicans VVC in immunocompromised patients, 600mg of boric acid in a gelatin capsule vaginally twice daily for 14 days is an option alongside non-fluconazole therapy."
+  },
+  {
+    "question": "Candida species respond to treatment with imidazoles such as clotrimazole and miconazole, while non-albican species may respond to:",
+    "options": {
+      "A": "Boric acid",
+      "B": "Benzathine penicillin",
+      "C": "Azithromycin",
+      "D": "Ciprofloxacin"
+    },
+    "correct": "A",
+    "explanation": "Candida species respond to imidazoles like clotrimazole and miconazole, whereas non-albican species may respond to boric acid."
+  },
+  {
+    "question": "Bacterial Vaginosis (BV) is best described as:",
+    "options": {
+      "A": "A sexually transmitted infection caused by a protozoan",
+      "B": "The most common cause of vaginal discharge among women of childbearing age, resulting from alterations in vaginal ecosystem, not a sexually transmitted infection",
+      "C": "A fungal infection of the vagina",
+      "D": "A viral infection of the genital tract"
+    },
+    "correct": "B",
+    "explanation": "BV is the most common cause of vaginal discharge in women of childbearing age. It is not a sexually transmitted infection, but results from alterations in the vaginal ecosystem causing increased vaginal pH."
+  },
+  {
+    "question": "The commonest organism implicated in bacterial vaginosis is:",
+    "options": {
+      "A": "Candida albicans",
+      "B": "Gardnerella vaginalis",
+      "C": "Trichomonas vaginalis",
+      "D": "Neisseria gonorrhoeae"
+    },
+    "correct": "B",
+    "explanation": "Gardnerella vaginalis is the commonest organism implicated in bacterial vaginosis, though others like Mycoplasma hominis and Mobiluncus spp. are also involved."
+  },
+  {
+    "question": "A classic clinical feature of bacterial vaginosis is:",
+    "options": {
+      "A": "Strawberry cervix",
+      "B": "Fishy vaginal discharge after unprotected sex and during menses",
+      "C": "Painless genital chancre",
+      "D": "Cottage cheese discharge"
+    },
+    "correct": "B",
+    "explanation": "The clinical feature of BV is a fishy vaginal discharge, particularly after unprotected sex and during menses, due to alterations in vaginal pH."
+  },
+  {
+    "question": "Which is a listed risk factor for bacterial vaginosis?",
+    "options": {
+      "A": "Immunosuppressive states like HIV",
+      "B": "Multiple sexual partners, new sexual partner, pregnancy, smoking, and black race",
+      "C": "Prolonged antibiotic use",
+      "D": "Use of oral contraceptives"
+    },
+    "correct": "B",
+    "explanation": "Risk factors for BV include multiple sexual partners, a new sexual partner, pregnancy, smoking, and black race."
+  },
+  {
+    "question": "The treatment for bacterial vaginosis is:",
+    "options": {
+      "A": "Oral metronidazole or clindamycin",
+      "B": "Oral azithromycin",
+      "C": "Injection ceftriaxone",
+      "D": "Oral fluconazole"
+    },
+    "correct": "A",
+    "explanation": "Treatment for bacterial vaginosis is oral metronidazole or clindamycin, differing from the imidazole treatment used for candidiasis."
+  },
+  {
+    "question": "Gonorrhoea is caused by:",
+    "options": {
+      "A": "A gram-negative bacterium, Neisseria gonorrhoeae",
+      "B": "A gram-positive bacterium",
+      "C": "A protozoan parasite",
+      "D": "A fungus"
+    },
+    "correct": "A",
+    "explanation": "Gonorrhoea is a sexually transmitted infection caused by the gram-negative bacterium Neisseria gonorrhoeae."
+  },
+  {
+    "question": "The primary site of infection in gonorrhoea is the:",
+    "options": {
+      "A": "Skin",
+      "B": "Mucous membranes of the urethra, endocervix, rectum, pharynx, and conjunctiva",
+      "C": "Bone marrow",
+      "D": "Peripheral nerves"
+    },
+    "correct": "B",
+    "explanation": "The primary site of infection in gonorrhoea is the mucous membranes of the urethra, endocervix, rectum, pharynx, and conjunctiva."
+  },
+  {
+    "question": "In gonorrhoea, what percentage of cases are asymptomatic?",
+    "options": {
+      "A": "Over 50%",
+      "B": "Less than 10%",
+      "C": "Exactly 25%",
+      "D": "100%, always symptomatic"
+    },
+    "correct": "A",
+    "explanation": "Over 50% of gonorrhoea cases are asymptomatic, making it important to consider even without classic symptoms like altered vaginal discharge and dysuria."
+  },
+  {
+    "question": "According to the notes, the risk of a woman getting gonorrhoea from a single act of vaginal intercourse with an infected man is approximately:",
+    "options": {
+      "A": "20%",
+      "B": "60-80%",
+      "C": "100%",
+      "D": "5%"
+    },
+    "correct": "B",
+    "explanation": "The risk of a woman getting the infection from a single episode of vaginal intercourse with an infected man is 60-80%, while the risk of a man getting it from an infected woman is 20%."
+  },
+  {
+    "question": "Diagnosis of gonorrhoea may involve:",
+    "options": {
+      "A": "Gram staining of endocervical swab showing gram-negative intracellular diplococci (GNID)",
+      "B": "Darkfield microscopy",
+      "C": "VDRL test",
+      "D": "Amine test"
+    },
+    "correct": "A",
+    "explanation": "Diagnosis of gonorrhoea includes Gram staining of endocervical swab showing gram-negative intracellular diplococci (GNID), lower abdominal pain, dysuria, and culture on selected medium."
+  },
+  {
+    "question": "Treatment for gonorrhoea includes:",
+    "options": {
+      "A": "Oral ciprofloxacin, injection ceftriazone, and concurrent treatment for chlamydia due to high co-existing infection",
+      "B": "Oral metronidazole alone",
+      "C": "Injection benzathine penicillin",
+      "D": "Topical clotrimazole"
+    },
+    "correct": "A",
+    "explanation": "Treatment for gonorrhoea is oral ciprofloxacin, injection ceftriazone, treating for chlamydia as well due to high incidence of co-existing infection, and treating sexual partners."
+  },
+  {
+    "question": "A complication of gonorrhoea in newborns exposed during delivery is:",
+    "options": {
+      "A": "Ophthalmia neonatorum",
+      "B": "Congenital syphilis",
+      "C": "Vertical HIV transmission",
+      "D": "Hematocolpos"
+    },
+    "correct": "A",
+    "explanation": "Gonorrhoea can be transmitted from mother to child during delivery, causing ophthalmia neonatorum as a complication, alongside PID, tubal blockage, infertility, and chronic pelvic pain."
+  },
+  {
+    "question": "What percentage of Chlamydia trachomatis infections are asymptomatic, according to the notes?",
+    "options": {
+      "A": "10-20%",
+      "B": "50-70%",
+      "C": "Nearly 100%",
+      "D": "Less than 5%"
+    },
+    "correct": "B",
+    "explanation": "Clinical features of Chlamydia show it is asymptomatic in 50-70% of cases, though it may present with mucopurulent discharge, dysuria, and postcoital bleeding."
+  },
+  {
+    "question": "The treatment for chlamydia includes:",
+    "options": {
+      "A": "Oral azithromycin, doxycycline, or levofloxacin, with concurrent treatment for gonorrhea",
+      "B": "Topical clotrimazole",
+      "C": "Benzathine penicillin injection",
+      "D": "Oral fluconazole"
+    },
+    "correct": "A",
+    "explanation": "Treatment for chlamydia is oral azithromycin, doxycycline, or levofloxacin, with concurrent treatment for gonorrhea and treatment of sexual partner(s)."
+  },
+  {
+    "question": "Which complication is shared by both gonorrhoea and chlamydia infections?",
+    "options": {
+      "A": "Hematocolpos",
+      "B": "Pelvic inflammatory disease, tubal blockage, ectopic pregnancy, and infertility",
+      "C": "Clitoromegaly",
+      "D": "Vulva excision"
+    },
+    "correct": "B",
+    "explanation": "Both gonorrhoea and chlamydia share complications including pelvic inflammatory disease, tubal blockage, ectopic pregnancy, infertility, chronic pelvic pain, and ophthalmia neonatorum."
+  },
+  {
+    "question": "Syphilis is caused by:",
+    "options": {
+      "A": "The spirochete Treponema pallidum",
+      "B": "Neisseria gonorrhoeae",
+      "C": "Candida albicans",
+      "D": "Herpes simplex virus"
+    },
+    "correct": "A",
+    "explanation": "Syphilis is an infection caused by the spirochete Treponema pallidum, which may be acquired (sexually transmitted) or congenital (mother to fetus)."
+  },
+  {
+    "question": "The incubation period from exposure to development of primary syphilis lesions averages:",
+    "options": {
+      "A": "1 week",
+      "B": "3 weeks (range 10-90 days)",
+      "C": "6 months",
+      "D": "1 year"
+    },
+    "correct": "B",
+    "explanation": "The incubation period from time of exposure to development of primary lesions, which occur at the site of entry, averages 3 weeks but can range from 10-90 days."
+  },
+  {
+    "question": "The painless ulcer characteristic of primary syphilis is called a:",
+    "options": {
+      "A": "Chancre",
+      "B": "Chancroid",
+      "C": "Condyloma",
+      "D": "Bubo"
+    },
+    "correct": "A",
+    "explanation": "Primary syphilis presents as a painless ulcer called a chancre, or papule, at the site of entry, which is usually painless, firm, round, and small."
+  },
+  {
+    "question": "In women, the commonest site for a syphilitic chancre is the:",
+    "options": {
+      "A": "Labia",
+      "B": "Clitoris",
+      "C": "Cervix",
+      "D": "Vulva skin"
+    },
+    "correct": "C",
+    "explanation": "Genital lesions are not usually seen in women, as the commonest site for a chancre is the cervix; lesions may less commonly be seen on the labia and clitoris."
+  },
+  {
+    "question": "Latent syphilis is defined as:",
+    "options": {
+      "A": "Active chancre formation",
+      "B": "Serological evidence (positive blood test) for syphilis but no clinical manifestations",
+      "C": "The stage requiring immediate hospitalization",
+      "D": "A stage that always progresses to tertiary syphilis"
+    },
+    "correct": "B",
+    "explanation": "Latent syphilis refers to serological evidence (positive blood test) for syphilis but no clinical manifestations, as features of secondary syphilis have resolved."
+  },
+  {
+    "question": "What proportion of untreated latent syphilis patients go on to develop tertiary syphilis?",
+    "options": {
+      "A": "About one third",
+      "B": "About 90%",
+      "C": "All of them",
+      "D": "Less than 1%"
+    },
+    "correct": "A",
+    "explanation": "About one third of untreated latent syphilis patients go on to develop tertiary syphilis, whereas the rest remain asymptomatic."
+  },
+  {
+    "question": "The three general categories of tertiary syphilis are:",
+    "options": {
+      "A": "Primary, secondary, and latent syphilis",
+      "B": "Cardiovascular syphilis, neurosyphilis, and gummatous syphilis",
+      "C": "Congenital, acquired, and recurrent syphilis",
+      "D": "Chancre, rash, and gumma"
+    },
+    "correct": "B",
+    "explanation": "Tertiary syphilis has become rare since the discovery of penicillin; its 3 general categories are cardiovascular syphilis, neurosyphilis, and gummatous syphilis."
+  },
+  {
+    "question": "Diagnostic tests for syphilis include:",
+    "options": {
+      "A": "VDRL, RPR, TPHA, and TPPA",
+      "B": "Amine test",
+      "C": "Three swab test",
+      "D": "Gram stain only"
+    },
+    "correct": "A",
+    "explanation": "Diagnosis of syphilis includes identification by darkfield microscopy, VDRL/rapid plasma reagin test (RPR), Treponema pallidum hemagglutination assay (TPHA), and Treponema pallidum particle agglutination (TPPA)."
+  },
+  {
+    "question": "The treatment of choice for syphilis is:",
+    "options": {
+      "A": "Injection benzathine penicillin",
+      "B": "Oral metronidazole",
+      "C": "Oral fluconazole",
+      "D": "Injection ceftriaxone"
+    },
+    "correct": "A",
+    "explanation": "Treatment of syphilis is injection benzathine penicillin, with oral erythromycin as an alternative if allergic to benzathine penicillin; sexual partners and newborns of positive mothers should also be treated."
+  },
+  {
+    "question": "Genital herpes is caused by:",
+    "options": {
+      "A": "Herpes simplex virus (HSV), of which there are 2 types",
+      "B": "Human papillomavirus",
+      "C": "Treponema pallidum",
+      "D": "Neisseria gonorrhoeae"
+    },
+    "correct": "A",
+    "explanation": "Genital herpes infection is caused by herpes simplex virus (HSV); there are 2 types, type I and type II, with type II more implicated in genital infections."
+  },
+  {
+    "question": "The incubation period for genital herpes is:",
+    "options": {
+      "A": "2-7 days",
+      "B": "10-90 days",
+      "C": "3 weeks only",
+      "D": "6 months"
+    },
+    "correct": "A",
+    "explanation": "The incubation period for genital herpes infections is 2-7 days, with tingling or itching occurring shortly before vesicles appear on the vulva, vagina, or cervix."
+  },
+  {
+    "question": "Recurrence of genital herpes lesions may occur with factors such as:",
+    "options": {
+      "A": "Fever, emotional stress, and external factors near the spinal cord nerves",
+      "B": "A new sexual partner only",
+      "C": "Pregnancy only",
+      "D": "Antibiotic use"
+    },
+    "correct": "A",
+    "explanation": "Recurrence may occur with external factors such as fever and emotional stress, as the viral particles move along the peripheral nerves to the spinal cord where latent infection is established; recurrent lesions are smaller and fewer."
+  },
+  {
+    "question": "Treatment options for genital herpes include:",
+    "options": {
+      "A": "Acyclovir, famiciclovir, or valacyclovir, with analgesics and good perineal hygiene",
+      "B": "Oral metronidazole",
+      "C": "Injection benzathine penicillin",
+      "D": "Oral fluconazole"
+    },
+    "correct": "A",
+    "explanation": "Treatment for genital herpes includes acyclovir, famiciclovir, or valacyclovir, along with analgesics, dysuria management, and good perineal hygiene."
+  },
+  {
+    "question": "Pelvic Inflammatory Disease (PID) is defined as:",
+    "options": {
+      "A": "Inflammation caused by ascending infection in the upper genital tract",
+      "B": "A skin condition of the vulva",
+      "C": "A congenital anomaly of the uterus",
+      "D": "A fungal infection of the vagina"
+    },
+    "correct": "A",
+    "explanation": "PID is defined as inflammation caused by ascending infection in the upper genital tract, which includes structures above the internal os."
+  },
+  {
+    "question": "According to the notes, what percentage of PID cases are sexually transmitted infections ascending from the lower genital tract?",
+    "options": {
+      "A": "About 85%",
+      "B": "About 15%",
+      "C": "About 50%",
+      "D": "100%"
+    },
+    "correct": "A",
+    "explanation": "About 85% of PID cases are infections in the lower genital tract ascending to the upper genital tract; the remaining 15% follow gynaecological procedures that break the cervical mucus barrier."
+  },
+  {
+    "question": "Acute PID is best described as:",
+    "options": {
+      "A": "A single-organism infection always caused by Chlamydia",
+      "B": "A polymicrobial infection involving a mixture of aerobic and anaerobic bacteria from the vagina and cervix ascending to the upper genital tract",
+      "C": "A viral infection only",
+      "D": "A fungal infection of the ovary"
+    },
+    "correct": "B",
+    "explanation": "Acute PID is a polymicrobial infection involving a mixture of aerobic and anaerobic bacteria from the vagina and cervix ascending to the upper genital tract, allowing bacteria to break the cervical mucus barrier."
+  },
+  {
+    "question": "Which organism is commonly implicated in PID?",
+    "options": {
+      "A": "Neisseria gonorrhoeae, Chlamydia, Mycoplasma hominis",
+      "B": "Candida albicans only",
+      "C": "Trichomonas vaginalis only",
+      "D": "Treponema pallidum only"
+    },
+    "correct": "A",
+    "explanation": "Organisms commonly implicated in PID include Neisseria gonorrhoeae, Chlamydia, Mycoplasma hominis, peptococcus, and bacteroides, among others."
+  },
+  {
+    "question": "Which is a listed risk factor for PID?",
+    "options": {
+      "A": "Age between 15-25 years, multiple sexual partners, menstruation, and gynaecological procedures such as HSG, hysteroscopy, or IUCD insertion",
+      "B": "Black race only",
+      "C": "Pregnancy only",
+      "D": "Smoking only"
+    },
+    "correct": "A",
+    "explanation": "Risk factors for PID include age between 16-25 years, multiple sexual partners, menstruation, and gynaecological procedures such as HSG, hysteroscopy, or IUCD insertion."
+  },
+  {
+    "question": "Treatment for PID includes:",
+    "options": {
+      "A": "Triple therapy with ciprofloxacin, doxycycline/azithromycin, and metronidazole",
+      "B": "Oral fluconazole alone",
+      "C": "Oral acyclovir",
+      "D": "Benzathine penicillin alone"
+    },
+    "correct": "A",
+    "explanation": "Treatment of PID is triple therapy with ciprofloxacin, doxycycline/azithromycin, and metronidazole; for inpatients, IV clindamycin/gentamicin or ceftriaxone/metronidazole may be used."
+  },
+  {
+    "question": "A complication of acute PID includes:",
+    "options": {
+      "A": "Tubo-ovarian abscess, generalized peritonitis, tubal blockage, and ectopic pregnancy",
+      "B": "Hymenectomy requirement",
+      "C": "Labial synechiae",
+      "D": "Clitoromegaly"
+    },
+    "correct": "A",
+    "explanation": "Complications of acute PID include tubal blockage, ectopic pregnancy, infertility, pelvic abscess, generalized peritonitis, and tubo-ovarian abscess."
+  },
+  {
+    "question": "HIV-1 is noted in the notes to be:",
+    "options": {
+      "A": "Less virulent, less infective, and causes the majority of HIV infections globally",
+      "B": "More virulent, more infective, and causes the majority of HIV infections globally",
+      "C": "Only found in specific regions and non-transmissible sexually",
+      "D": "Identical in virulence to HIV-2"
+    },
+    "correct": "B",
+    "explanation": "HIV-1 is more virulent, more infective, and causes the majority of HIV infections globally compared to HIV-2."
+  },
+  {
+    "question": "A weakened immune system in HIV infection cannot protect the infected woman from serious infections; at this point she is said to clinically have:",
+    "options": {
+      "A": "Acute retroviral syndrome",
+      "B": "AIDS",
+      "C": "Latent HIV infection",
+      "D": "Seroconversion illness"
+    },
+    "correct": "B",
+    "explanation": "A weakened immune system that cannot protect infected women from serious infections means she is said to clinically have AIDS, which can occur as early as 2 years or as late as 10 years after infection."
+  },
+  {
+    "question": "In the HIV life cycle, the step where the virus binds to a CD4 receptor and one of 2 co-receptors on the host cell surface is called:",
+    "options": {
+      "A": "Fusion",
+      "B": "Binding",
+      "C": "Reverse transcription",
+      "D": "Integration"
+    },
+    "correct": "B",
+    "explanation": "Binding is the step where the virus binds to a CD4 receptor and one of 2 co-receptors on the surface of a CD4 T-lymphocyte, before the virus fuses with the host cell."
+  },
+  {
+    "question": "In the HIV life cycle, reverse transcriptase converts the single-stranded HIV RNA into:",
+    "options": {
+      "A": "A double-stranded HIV DNA",
+      "B": "Viral proteins directly",
+      "C": "Messenger RNA",
+      "D": "An integrase enzyme"
+    },
+    "correct": "A",
+    "explanation": "Reverse transcription is when an HIV enzyme, reverse transcriptase, converts the single-stranded HIV RNA to a double-stranded HIV DNA."
+  },
+  {
+    "question": "The HIV enzyme integrase functions to:",
+    "options": {
+      "A": "Cut long chains of HIV proteins into smaller individual proteins",
+      "B": "Insert the HIV DNA into the nucleus of the host cell's DNA, forming a provirus",
+      "C": "Convert RNA to DNA",
+      "D": "Bud new virus particles from the host cell"
+    },
+    "correct": "B",
+    "explanation": "Integration: an HIV enzyme called integrase inserts the newly formed HIV DNA into the nucleus of the host cell, where the integrated HIV DNA is called a provirus, which may remain inactive for years."
+  },
+  {
+    "question": "The final step of the HIV life cycle, where newly assembled virus buds from the host cell's outer membrane, is called:",
+    "options": {
+      "A": "Budding",
+      "B": "Fusion",
+      "C": "Transcription",
+      "D": "Replication"
+    },
+    "correct": "A",
+    "explanation": "Budding is when the newly assembled virus buds from the host cell's outer membrane, forming an envelope containing glycoproteins that help the new HIV copies bind to and infect other cells."
+  },
+  {
+    "question": "Nucleoside Reverse Transcriptase Inhibitors (NRTIs) include which of the following drugs?",
+    "options": {
+      "A": "Zidovudine, Lamivudine, Stavudine, Abacavir, Emtricitabine",
+      "B": "Nevirapine and Efavirenz",
+      "C": "Ritonavir and Saquinavir",
+      "D": "Tenofovir and Enfuviritide"
+    },
+    "correct": "A",
+    "explanation": "Nucleoside reverse transcriptase inhibitors (NRTI) include Zidovudine, Lamivudine, Stavudine, Abacavir, and Emtricitabine."
+  },
+  {
+    "question": "Non-nucleoside Reverse Transcriptase Inhibitors (NNRTIs) include:",
+    "options": {
+      "A": "Zidovudine and Lamivudine",
+      "B": "Efavirenz (EFV) and Nevirapine (NVP)",
+      "C": "Ritonavir and Indinavir",
+      "D": "Tenofovir (TDF)"
+    },
+    "correct": "B",
+    "explanation": "Non-nucleoside reverse transcriptase inhibitors (NNRTI) include Efavirenz (EFV) and Nevirapine (NVP), a distinct drug class from NRTIs."
+  },
+  {
+    "question": "Which drug class does Tenofovir (TDF) belong to?",
+    "options": {
+      "A": "Protease inhibitor",
+      "B": "Fusion inhibitor",
+      "C": "Nucleotide reverse transcriptase inhibitor (NtRTI)",
+      "D": "Integrase inhibitor"
+    },
+    "correct": "C",
+    "explanation": "Tenofovir (TDF) belongs to the class of nucleotide reverse transcriptase inhibitors (NtRTI), distinct from nucleoside RTIs."
+  },
+  {
+    "question": "Which drug class do Ritonavir, Saquinavir, and Indinavir belong to?",
+    "options": {
+      "A": "Protease inhibitors (PI)",
+      "B": "Fusion inhibitors (FI)",
+      "C": "Integrase inhibitors",
+      "D": "Non-nucleoside reverse transcriptase inhibitors"
+    },
+    "correct": "A",
+    "explanation": "Ritonavir, Saquinavir, and Indinavir are examples of protease inhibitors (PI), which act during the assembly step of the HIV life cycle."
+  },
+  {
+    "question": "Dolutegravir belongs to which new class of antiretroviral drugs?",
+    "options": {
+      "A": "Fusion inhibitors",
+      "B": "Integrase inhibitors",
+      "C": "Protease inhibitors",
+      "D": "Nucleoside reverse transcriptase inhibitors"
+    },
+    "correct": "B",
+    "explanation": "Integrase inhibitors are a new class of antiretroviral drugs, with Dolutegravir as an example, recommended in triple therapy regimens in pregnancy."
+  },
+  {
+    "question": "A recommended triple antiretroviral therapy regimen in pregnancy includes:",
+    "options": {
+      "A": "2 NRTI + 1 NNRTI, or 2 NRTI + 1 PI, or 2 NRTI + 1 integrase inhibitor",
+      "B": "3 NNRTI only",
+      "C": "1 NRTI + 1 PI + 1 FI",
+      "D": "4 NRTI combinations"
+    },
+    "correct": "A",
+    "explanation": "Recommended regimens in pregnancy include 2 NRTI + 1 NNRTI, 2 NRTI + 1 PI, or 2 NRTI + 1 integrase inhibitor."
+  },
+  {
+    "question": "A social factor that increases women's risk for HIV acquisition includes:",
+    "options": {
+      "A": "Vaginal trauma during sex",
+      "B": "Low literacy rate and economic dependence on men",
+      "C": "Postpartum hemorrhage",
+      "D": "Anemia"
+    },
+    "correct": "B",
+    "explanation": "Social factors like low literacy rate and economic dependence on men are listed as reasons women are at increased risk for HIV acquisition, alongside biological risk factors."
+  },
+  {
+    "question": "In the absence of an obstetric indication, vaginal delivery in HIV-positive women is recommended when:",
+    "options": {
+      "A": "The maternal viral load is high",
+      "B": "The maternal viral load is low",
+      "C": "The woman refuses ART",
+      "D": "Regardless of viral load"
+    },
+    "correct": "B",
+    "explanation": "In the absence of an obstetric indication, vaginal delivery is much safer for both mother and baby than cesarean delivery if the maternal viral load is low."
+  },
+  {
+    "question": "For women on HAART with an undetectable viral load at 34-36 weeks, the preferred mode of delivery is:",
+    "options": {
+      "A": "Elective cesarean delivery is mandatory",
+      "B": "Vaginal delivery, as the risk of MTCT is very low",
+      "C": "Instrumental vaginal delivery only",
+      "D": "Home delivery without medical supervision"
+    },
+    "correct": "B",
+    "explanation": "Women on HAART with undetectable viral load at 34-36 weeks may choose to have vaginal delivery, as the risk of MTCT (mother-to-child transmission) is very low."
+  },
+  {
+    "question": "For women on HAART with a viral load greater than 1000 copies/ml at 34-36 weeks, which mode of delivery is recommended?",
+    "options": {
+      "A": "Vaginal delivery regardless of viral load",
+      "B": "Elective cesarean delivery prior to rupture of membranes reduces risk of MTCT by 50%",
+      "C": "Home delivery",
+      "D": "Instrumental vaginal delivery"
+    },
+    "correct": "B",
+    "explanation": "Women on HAART with viral load >1000 copies/ml at 34-36 weeks, or women not on HAART, may choose elective cesarean delivery prior to rupture of membranes, which reduces the risk of MTCT by 50%."
+  },
+  {
+    "question": "A measure to minimize risk during labour and delivery for HIV-positive women includes:",
+    "options": {
+      "A": "Routine amniotomy",
+      "B": "Washing the vagina with diluted chlorhexidine, minimizing vaginal deliveries, and avoiding instrumental vaginal delivery if possible",
+      "C": "Routine forceps use",
+      "D": "Encouraging prolonged rupture of membranes"
+    },
+    "correct": "B",
+    "explanation": "Management during labour and delivery includes washing the vagina with diluted chlorhexidine, minimizing vaginal deliveries, delaying amniotomy (risk increases by 2% as rupture duration increases), and avoiding instrumental vaginal delivery if possible."
+  },
+  {
+    "question": "Care of the HIV-exposed newborn includes:",
+    "options": {
+      "A": "Start syrup zidovudine and nevirapine within 72 hours of birth",
+      "B": "Immediate breastfeeding only, no other care",
+      "C": "Withholding all medication until 6 weeks",
+      "D": "Routine blood transfusion"
+    },
+    "correct": "A",
+    "explanation": "Care of the newborn includes washing the newborn after birth especially the face, and starting syrup zidovudine and nevirapine within 72 hours, continuing for 12 weeks."
+  },
+  {
+    "question": "Regarding feeding options for infants of HIV-positive mothers, the notes advise:",
+    "options": {
+      "A": "Mixed breastfeeding and formula feeding is recommended",
+      "B": "Avoid mixed breastfeeding and formula feeding; counsel on options of newborn feeding",
+      "C": "Formula feeding is mandatory for all",
+      "D": "Breastfeeding should stop immediately after birth"
+    },
+    "correct": "B",
+    "explanation": "Feeding options for the newborn include counseling on feeding options, with formula feeds for those who choose it after counseling on safety, exclusive breastfeeding for 6 months for those who choose it, and avoiding mixed breastfeeding and formula feeding."
+  },
+  {
+    "question": "According to the early infant prophylaxis algorithm, if initial DBS (dried blood spot) is positive, the next step is:",
+    "options": {
+      "A": "Immediately stop all prophylaxis",
+      "B": "Take confirmatory DBS sample and start ART",
+      "C": "Wait until 18 months for antibody testing",
+      "D": "Discharge the child with no follow-up"
+    },
+    "correct": "B",
+    "explanation": "If DBS is positive, a confirmatory DBS sample is taken and ART is started while awaiting confirmatory results, as per the early infant diagnosis algorithm."
+  },
+  {
+    "question": "If the initial DBS within 6 weeks of life is positive, prophylaxis should be:",
+    "options": {
+      "A": "Continued regardless",
+      "B": "Stopped, as the child is likely infected and needs further confirmatory testing and ART",
+      "C": "Doubled in dose",
+      "D": "Switched to formula feeding only"
+    },
+    "correct": "B",
+    "explanation": "If initial DBS within 6 weeks is positive, prophylaxis is stopped as the child needs confirmatory testing and to start ART if confirmed infected, per the early infant prophylaxis protocol."
+  },
+  {
+    "question": "A vesico-vaginal fistula (VVF) is defined as:",
+    "options": {
+      "A": "An abnormal communication between the bladder and the vagina",
+      "B": "An abnormal communication between the rectum and the vagina",
+      "C": "A congenital anomaly of the uterus",
+      "D": "A type of ovarian cyst"
+    },
+    "correct": "A",
+    "explanation": "Vesico-vaginal fistula is an abnormal communication between two epithelial surfaces, specifically between the bladder and the vagina."
+  },
+  {
+    "question": "The leading cause of vesico-vaginal fistula in developing countries is:",
+    "options": {
+      "A": "Malignancy",
+      "B": "Obstetric trauma: prolonged or obstructed labour, instrumental vaginal delivery",
+      "C": "Radiation therapy",
+      "D": "Sexual assault"
+    },
+    "correct": "B",
+    "explanation": "Obstetric trauma, particularly prolonged or obstructed labour and instrumental vaginal delivery, is the leading cause of VVF in developing countries, with fistula typically presenting within 1-3 weeks after tissue injury."
+  },
+  {
+    "question": "Clinical presentation of VVF includes:",
+    "options": {
+      "A": "Continuous leakage of urine from the vagina, fever, pain, vaginal discharge, vulva pruritus, and vulva itching",
+      "B": "Cyclical pelvic pain with amenorrhea",
+      "C": "Painless genital ulcer",
+      "D": "Profuse frothy discharge"
+    },
+    "correct": "A",
+    "explanation": "Clinical presentation of fistula includes continuous leakage of urine from the vagina, fever, pain, vaginal discharge, vulva pruritus, vulva itching, and infections."
+  },
+  {
+    "question": "Diagnosis of VVF may include:",
+    "options": {
+      "A": "Three swab test using methylene blue or indigo carmine, and cystoscopy",
+      "B": "VDRL test",
+      "C": "Amine test",
+      "D": "Gram stain"
+    },
+    "correct": "A",
+    "explanation": "Diagnosis of VVF includes vaginal inspection with or without speculum, the three swab test using methylene blue or indigo carmine, and cystoscopy."
+  },
+  {
+    "question": "Conservative management of VVF involves:",
+    "options": {
+      "A": "Immediate surgical repair only",
+      "B": "Continuous bladder drainage with an indwelling catheter for 4-8 weeks",
+      "C": "Oral antibiotics alone",
+      "D": "Hormone replacement therapy"
+    },
+    "correct": "B",
+    "explanation": "Conservative management of VVF is continuous bladder drainage with an indwelling catheter for 4-8 weeks, with surgical management as an alternative option."
+  },
+  {
+    "question": "Most rectovaginal fistulae are related to obstetric events and tend to be located:",
+    "options": {
+      "A": "At the proximal third of the vagina near the cervix",
+      "B": "At the distal third of the vagina just above the hymen",
+      "C": "In the fallopian tube",
+      "D": "In the ovary"
+    },
+    "correct": "B",
+    "explanation": "Most rectovaginal fistulae are related to obstetric events and tend to be at the distal third of the vagina, just above the hymen."
+  },
+  {
+    "question": "A risk factor for rectovaginal fistula includes:",
+    "options": {
+      "A": "Obstetric trauma such as 3rd and 4th degree perineal tears",
+      "B": "FGM only",
+      "C": "Imperforate hymen",
+      "D": "Vaginal agenesis"
+    },
+    "correct": "A",
+    "explanation": "Risk factors for RVF include obstetric trauma (3rd and 4th degree perineal tear, unrecognized vaginal tears), pelvic surgeries, trauma, infections (e.g. tuberculosis, syphilis), malignancy, and previous radiation exposure."
+  },
+  {
+    "question": "Clinical presentation of rectovaginal fistula includes:",
+    "options": {
+      "A": "Leakage of flatus or stools through the vagina, recurrent vaginal infections, and recurrent urinary tract infection",
+      "B": "Painless chancre",
+      "C": "Cyclical pelvic pain",
+      "D": "Profuse frothy discharge"
+    },
+    "correct": "A",
+    "explanation": "Clinical presentation of RVF includes leakage of flatus or stools through the vagina, recurrent vaginal infections, and recurrent urinary tract infections."
+  },
+  {
+    "question": "Uterine prolapse is best defined as:",
+    "options": {
+      "A": "A form of pelvic organ prolapse where the uterus and portion of the upper vagina protrude into the vagina, due to weakened pelvic floor muscles and ligaments",
+      "B": "An abnormal communication between the uterus and bladder",
+      "C": "A congenital absence of the uterus",
+      "D": "A malignant growth of the uterus"
+    },
+    "correct": "A",
+    "explanation": "Uterine prolapse is a form of pelvic organ prolapse where the uterus and portion of the upper part of the vagina protrude into the vagina, resulting from weakening of the pelvic floor muscles and ligaments."
+  },
+  {
+    "question": "An obstetric risk factor for uterine prolapse includes:",
+    "options": {
+      "A": "Prolonged second stage of labour, macrosomic baby, operative vaginal delivery, and anal sphincter injuries",
+      "B": "Use of oral contraceptives",
+      "C": "A new sexual partner",
+      "D": "Candida infection"
+    },
+    "correct": "A",
+    "explanation": "Obstetric risk factors for uterine prolapse include prolonged second stage of labour, macrosomic baby, operative vaginal delivery, and anal sphincter injuries."
+  },
+  {
+    "question": "Besides obstetric factors, which is also a risk factor for uterine prolapse?",
+    "options": {
+      "A": "Menopause, raised intra-abdominal pressure (e.g. occupational weight lifting, chronic cough, constipation), and connective tissue disease",
+      "B": "Imperforate hymen",
+      "C": "Vaginal agenesis",
+      "D": "Chlamydia infection"
+    },
+    "correct": "A",
+    "explanation": "Other risk factors for uterine prolapse include menopause, raised intraabdominal pressure from occupational weight lifting, chronic cough, or constipation, and connective tissue disease."
+  },
+  {
+    "question": "Clinical presentation of uterine prolapse includes:",
+    "options": {
+      "A": "Sensation of mass or protrusion in the vagina, pelvic pressure, urinary incontinence, and dyspareunia",
+      "B": "Profuse frothy discharge",
+      "C": "Painless genital ulcer",
+      "D": "Fishy vaginal discharge"
+    },
+    "correct": "A",
+    "explanation": "Clinical presentation of uterine prolapse includes sensation of mass or protrusion in the vagina, pelvic pressure, urinary incontinence/frequency, need to manually reduce prolapse to void, digital evacuation for defecation, and dyspareunia."
+  },
+  {
+    "question": "Non-surgical management options for uterine prolapse include:",
+    "options": {
+      "A": "Estrogen replacement therapy, pelvic floor/Kegel exercise, and use of a vaginal pessary",
+      "B": "Oral metronidazole",
+      "C": "Deinfibulation",
+      "D": "Hymenectomy"
+    },
+    "correct": "A",
+    "explanation": "Non-surgical management of uterine prolapse includes estrogen replacement therapy, pelvic floor exercise (Kegel exercise), and the use of a vaginal pessary, with surgical management as a further option."
+  }
+]

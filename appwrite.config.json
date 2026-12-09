@@ -1,0 +1,447 @@
+{
+  "projectId": "6b187238002794bb797a",
+  "projectName": "quizapp",
+  "endpoint": "https://fra.cloud.appwrite.io/v1",
+  "settings": {
+    "services": {
+      "account": true,
+      "avatars": false,
+      "databases": true,
+      "locale": false,
+      "health": true,
+      "storage": false,
+      "teams": true,
+      "users": true,
+      "sites": false,
+      "functions": true,
+      "graphql": false,
+      "messaging": false
+    },
+    "protocols": {
+      "rest": true,
+      "graphql": false,
+      "websocket": true
+    },
+    "auth": {
+      "methods": {
+        "jwt": true,
+        "phone": false,
+        "invites": false,
+        "anonymous": false,
+        "email-otp": false,
+        "magic-url": false,
+        "email-password": true
+      },
+      "security": {
+        "duration": 31536000,
+        "limit": null,
+        "sessionsLimit": 10,
+        "passwordHistory": null,
+        "passwordDictionary": false,
+        "personalDataCheck": false,
+        "sessionAlerts": false,
+        "mockNumbers": []
+      }
+    }
+  },
+  "functions": [
+    {
+      "$id": "quizapp-worker",
+      "name": "quizapp-worker",
+      "runtime": "node-22",
+      "execute": [
+        "any"
+      ],
+      "events": [],
+      "schedule": "",
+      "scopes": [
+        "databases.read",
+        "documents.read",
+        "documents.write",
+        "users.read"
+      ],
+      "path": "appwrite/functions/quizapp-worker",
+      "entrypoint": "src/main.js",
+      "commands": "npm install",
+      "specification": "s-0.5vcpu-512mb"
+    }
+  ],
+  "teams": [
+    {
+      "$id": "admin",
+      "name": "admin",
+      "prefs": {}
+    }
+  ],
+  "tablesDB": [
+    {
+      "$id": "main",
+      "name": "main",
+      "enabled": true
+    }
+  ],
+  "tables": [
+    {
+      "$id": "quizzes",
+      "$permissions": [
+        "read(\"any\")",
+        "create(\"team:admin\")",
+        "update(\"team:admin\")",
+        "delete(\"team:admin\")"
+      ],
+      "databaseId": "main",
+      "name": "quizzes",
+      "enabled": true,
+      "indexes": [
+        {
+          "key": "slug_unique",
+          "type": "unique",
+          "status": "available",
+          "orders": [],
+          "columns": [
+            "slug"
+          ]
+        },
+        {
+          "key": "subject_idx",
+          "type": "key",
+          "status": "available",
+          "orders": [],
+          "columns": [
+            "subject"
+          ]
+        }
+      ],
+      "rowSecurity": true,
+      "columns": [
+        {
+          "key": "title",
+          "type": "string",
+          "required": true,
+          "array": false,
+          "size": 200,
+          "default": null,
+          "encrypt": false
+        },
+        {
+          "key": "subject",
+          "type": "string",
+          "required": true,
+          "array": false,
+          "size": 100,
+          "default": null,
+          "encrypt": false
+        },
+        {
+          "key": "slug",
+          "type": "string",
+          "required": true,
+          "array": false,
+          "size": 100,
+          "default": null,
+          "encrypt": false
+        },
+        {
+          "key": "duration_minutes",
+          "type": "integer",
+          "required": true,
+          "array": false,
+          "min": 1,
+          "max": 480
+        },
+        {
+          "key": "is_published",
+          "type": "boolean",
+          "required": false,
+          "array": false,
+          "default": false
+        },
+        {
+          "key": "is_paused",
+          "type": "boolean",
+          "required": false,
+          "array": false,
+          "default": false
+        },
+        {
+          "key": "pass_threshold_pct",
+          "type": "integer",
+          "required": false,
+          "array": false,
+          "default": null,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "created_at",
+          "type": "datetime",
+          "required": true,
+          "array": false
+        },
+        {
+          "key": "updated_at",
+          "type": "datetime",
+          "required": true,
+          "array": false
+        }
+      ]
+    },
+    {
+      "$id": "questions",
+      "$permissions": [
+        "create(\"team:admin\")",
+        "update(\"team:admin\")",
+        "delete(\"team:admin\")"
+      ],
+      "databaseId": "main",
+      "name": "questions",
+      "enabled": true,
+      "indexes": [
+        {
+          "key": "quiz_id_idx",
+          "type": "key",
+          "status": "available",
+          "orders": [],
+          "columns": [
+            "quiz_id"
+          ]
+        },
+        {
+          "key": "quiz_order_idx",
+          "type": "key",
+          "status": "available",
+          "orders": [
+            "ASC",
+            "ASC"
+          ],
+          "columns": [
+            "quiz_id",
+            "order"
+          ]
+        }
+      ],
+      "rowSecurity": true,
+      "columns": [
+        {
+          "key": "quiz_id",
+          "type": "string",
+          "required": true,
+          "array": false,
+          "size": 36,
+          "default": null,
+          "encrypt": false
+        },
+        {
+          "key": "question_text",
+          "type": "string",
+          "required": true,
+          "array": false,
+          "size": 2000,
+          "default": null,
+          "encrypt": false
+        },
+        {
+          "key": "option_a",
+          "type": "string",
+          "required": true,
+          "array": false,
+          "size": 500,
+          "default": null,
+          "encrypt": false
+        },
+        {
+          "key": "option_b",
+          "type": "string",
+          "required": true,
+          "array": false,
+          "size": 500,
+          "default": null,
+          "encrypt": false
+        },
+        {
+          "key": "option_c",
+          "type": "string",
+          "required": true,
+          "array": false,
+          "size": 500,
+          "default": null,
+          "encrypt": false
+        },
+        {
+          "key": "option_d",
+          "type": "string",
+          "required": true,
+          "array": false,
+          "size": 500,
+          "default": null,
+          "encrypt": false
+        },
+        {
+          "key": "correct_option",
+          "type": "string",
+          "required": true,
+          "array": false,
+          "default": null,
+          "format": "enum",
+          "elements": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "key": "explanation",
+          "type": "string",
+          "required": false,
+          "array": false,
+          "size": 1000,
+          "default": null,
+          "encrypt": false
+        },
+        {
+          "key": "order",
+          "type": "integer",
+          "required": true,
+          "array": false,
+          "default": null,
+          "min": 1,
+          "max": 1000
+        }
+      ]
+    },
+    {
+      "$id": "attempts",
+      "$permissions": [
+        "read(\"team:admin\")",
+        "update(\"team:admin\")",
+        "delete(\"team:admin\")"
+      ],
+      "databaseId": "main",
+      "name": "attempts",
+      "enabled": true,
+      "indexes": [
+        {
+          "key": "quiz_id_idx",
+          "type": "key",
+          "status": "available",
+          "orders": [],
+          "columns": [
+            "quiz_id"
+          ]
+        },
+        {
+          "key": "quiz_finished_idx",
+          "type": "key",
+          "status": "available",
+          "orders": [
+            "ASC",
+            "DESC"
+          ],
+          "columns": [
+            "quiz_id",
+            "finished_at"
+          ]
+        },
+        {
+          "key": "email_idx",
+          "type": "key",
+          "status": "available",
+          "orders": [],
+          "columns": [
+            "student_email"
+          ]
+        }
+      ],
+      "rowSecurity": true,
+      "columns": [
+        {
+          "key": "quiz_id",
+          "type": "string",
+          "required": true,
+          "array": false,
+          "size": 36,
+          "default": null,
+          "encrypt": false
+        },
+        {
+          "key": "student_name",
+          "type": "string",
+          "required": true,
+          "array": false,
+          "size": 200,
+          "default": null,
+          "encrypt": false
+        },
+        {
+          "key": "student_email",
+          "type": "string",
+          "required": true,
+          "array": false,
+          "size": 254,
+          "default": null,
+          "encrypt": false
+        },
+        {
+          "key": "answers",
+          "type": "string",
+          "required": true,
+          "array": false,
+          "size": 10000,
+          "default": null,
+          "encrypt": false
+        },
+        {
+          "key": "score",
+          "type": "integer",
+          "required": true,
+          "array": false,
+          "default": null,
+          "min": 0,
+          "max": 1000
+        },
+        {
+          "key": "total",
+          "type": "integer",
+          "required": true,
+          "array": false,
+          "default": null,
+          "min": 1,
+          "max": 1000
+        },
+        {
+          "key": "percentage",
+          "type": "double",
+          "required": true,
+          "array": false,
+          "default": null,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "timed_out",
+          "type": "boolean",
+          "required": false,
+          "array": false,
+          "default": false
+        },
+        {
+          "key": "started_at",
+          "type": "datetime",
+          "required": true,
+          "array": false,
+          "default": null,
+          "format": ""
+        },
+        {
+          "key": "finished_at",
+          "type": "datetime",
+          "required": true,
+          "array": false,
+          "default": null,
+          "format": ""
+        }
+      ]
+    }
+  ]
+}

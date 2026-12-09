@@ -1,0 +1,964 @@
+/* app/globals.css */
+
+/* ---------------------------------------------------------------- */
+/* Fonts — self-hosted, no external requests                         */
+/* Inter: UI/body text. Lexend: quiz titles, scores, big numbers.     */
+/* ---------------------------------------------------------------- */
+
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter/inter-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter/inter-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter/inter-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter/inter-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter/inter-latin-800-normal.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lexend";
+  src: url("/fonts/lexend/lexend-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lexend";
+  src: url("/fonts/lexend/lexend-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lexend";
+  src: url("/fonts/lexend/lexend-latin-800-normal.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---------------------------------------------------------------- */
+/* Design tokens                                                     */
+/* ---------------------------------------------------------------- */
+
+:root {
+  --font-ui: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Lexend", var(--font-ui);
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --color-primary-50: #eff6ff;
+  --color-primary-100: #dbeafe;
+  --color-primary-500: #3b82f6;
+  --color-primary-600: #2563eb;
+  --color-primary-700: #1d4ed8;
+
+  --color-success-50: #f0fdf4;
+  --color-success-500: #22c55e;
+  --color-success-600: #16a34a;
+  --color-success-700: #15803d;
+
+  --color-error-50: #fef2f2;
+  --color-error-500: #ef4444;
+  --color-error-600: #dc2626;
+  --color-error-700: #b91c1c;
+
+  --color-warning-50: #fffbeb;
+  --color-warning-500: #f59e0b;
+  --color-warning-600: #d97706;
+
+  --color-gray-50: #f9fafb;
+  --color-gray-100: #f3f4f6;
+  --color-gray-200: #e5e7eb;
+  --color-gray-300: #d1d5db;
+  --color-gray-400: #9ca3af;
+  --color-gray-500: #6b7280;
+  --color-gray-600: #4b5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1f2937;
+  --color-gray-900: #111827;
+
+  --color-bg: #ffffff;
+  --color-bg-muted: var(--color-gray-50);
+  --color-surface: #ffffff;
+  --color-border: var(--color-gray-200);
+  --color-text: var(--color-gray-900);
+  --color-text-muted: var(--color-gray-500);
+  --color-primary: var(--color-primary-600);
+  --color-muted: var(--color-gray-500);
+
+  --spacing-unit: 8px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 2px rgba(17, 24, 39, 0.05);
+  --shadow-md: 0 4px 12px rgba(17, 24, 39, 0.08);
+  --max-width: 720px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #0b1120;
+    --color-bg-muted: #0f172a;
+    --color-surface: #141c2e;
+    --color-border: #253249;
+    --color-text: #f1f5f9;
+    --color-text-muted: #94a3b8;
+    --color-primary: var(--color-primary-500);
+    --color-muted: #94a3b8;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.4);
+  }
+}
+
+/* ---------------------------------------------------------------- */
+/* Base                                                               */
+/* ---------------------------------------------------------------- */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 12px;
+}
+
+h1 {
+  font-size: 2rem;
+}
+h2 {
+  font-size: 1.5rem;
+}
+h3 {
+  font-size: 1.125rem;
+}
+
+p {
+  margin: 0 0 12px;
+  color: var(--color-text);
+}
+
+button {
+  font-family: inherit;
+}
+
+input {
+  font-family: inherit;
+}
+
+a {
+  color: var(--color-primary);
+}
+
+/* ---------------------------------------------------------------- */
+/* Layout helpers                                                     */
+/* ---------------------------------------------------------------- */
+
+.page {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 24px;
+}
+
+.page-centered {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+}
+
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: 32px;
+}
+
+.terms-ack {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 20px 0;
+  font-size: 0.95rem;
+}
+
+.terms-ack input {
+  width: 16px;
+  height: 16px;
+}
+
+/* ---------------------------------------------------------------- */
+/* Buttons                                                            */
+/* ---------------------------------------------------------------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease,
+    transform 0.05s ease;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--color-primary-700);
+}
+
+.btn-secondary {
+  background: transparent;
+  border-color: var(--color-border);
+  color: var(--color-text);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: var(--color-bg-muted);
+}
+
+.btn-block {
+  display: flex;
+  width: 100%;
+}
+
+/* ---------------------------------------------------------------- */
+/* Quiz-taking flow                                                   */
+/* ---------------------------------------------------------------- */
+
+.progress-track {
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--color-gray-200);
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--color-primary);
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+
+.question-card {
+  width: 100%;
+}
+
+.question-text {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.25rem;
+  margin-bottom: 20px;
+}
+
+.option-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.option-button {
+  width: 100%;
+  text-align: left;
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 1rem;
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    background 0.15s ease;
+}
+
+.option-button:hover {
+  border-color: var(--color-primary-500);
+  background: var(--color-primary-50);
+}
+
+.option-button[aria-pressed="true"] {
+  border-color: var(--color-primary);
+  background: var(--color-primary-50);
+  font-weight: 600;
+}
+
+.option-key {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: var(--color-gray-100);
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-right: 10px;
+}
+
+.option-button[aria-pressed="true"] .option-key {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.timer {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  font-size: 1.125rem;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--color-gray-100);
+  color: var(--color-text);
+  letter-spacing: 0.02em;
+}
+
+.timer-warning {
+  background: var(--color-warning-50);
+  color: var(--color-warning-600);
+}
+
+.jump-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(36px, 1fr));
+  gap: 8px;
+  width: 100%;
+}
+
+.jump-grid button {
+  aspect-ratio: 1;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.jump-grid button[data-answered="true"] {
+  border-color: var(--color-success-500);
+  background: var(--color-success-50);
+  color: var(--color-success-700);
+}
+
+.jump-grid button[aria-current="true"] {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 2px var(--color-primary-100);
+  color: var(--color-primary-700);
+}
+
+/* ---------------------------------------------------------------- */
+/* Results                                                            */
+/* ---------------------------------------------------------------- */
+
+.results-score {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.results-percentage {
+  font-size: 1.125rem;
+  color: var(--color-text-muted);
+  margin-bottom: 8px;
+}
+
+.results-timedout {
+  display: inline-block;
+  background: var(--color-warning-50);
+  color: var(--color-warning-600);
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.missed-list {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.missed-item {
+  border: 1px solid var(--color-error-50);
+  background: var(--color-error-50);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+}
+
+.missed-item .your-answer {
+  color: var(--color-error-700);
+}
+
+.missed-item .correct-answer {
+  color: var(--color-success-700);
+  font-weight: 600;
+}
+
+.results-actions {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+}
+
+.results-actions-top {
+  margin-top: 0;
+  margin-bottom: 24px;
+  justify-content: flex-start;
+}
+
+/* ---------------------------------------------------------------- */
+/* Forms                                                              */
+/* ---------------------------------------------------------------- */
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  text-align: left;
+}
+
+.field input {
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--color-text);
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.field input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-100);
+}
+
+/* ---------------------------------------------------------------- */
+/* Admin dashboard — dense, grayscale, utilitarian                   */
+/* ---------------------------------------------------------------- */
+
+.admin-shell {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg-muted);
+}
+
+.admin-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 14px 24px;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.admin-nav a {
+  color: var(--color-text-muted);
+  text-decoration: none;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+}
+
+.admin-nav a:hover {
+  background: var(--color-bg-muted);
+  color: var(--color-text);
+}
+
+.admin-nav-sep {
+  color: var(--color-border);
+}
+
+.admin-main {
+  flex: 1;
+  padding: 24px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  font-size: 0.875rem;
+}
+
+.admin-table th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  background: var(--color-bg-muted);
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.admin-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* Added for QuizFlow's quiz phase (batch 3): side-by-side JumpGrid and
+   question panel on wide screens, stacked on narrow ones. */
+.quiz-layout {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.quiz-sidebar {
+  flex: 0 0 auto;
+  width: 220px;
+}
+
+.quiz-meta {
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.quiz-main {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.quiz-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+/* Added for batched question pages: several QuestionCards stacked per
+   page instead of one question per screen. */
+.quiz-meta-page {
+  font-weight: 400;
+  color: var(--color-text-muted, #666);
+  margin-top: -0.5rem;
+}
+
+.quiz-page-question {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--color-border, #e2e2e2);
+}
+
+.quiz-page-question:last-of-type {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.quiz-page-question-number {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--color-text-muted, #666);
+}
+
+@media (max-width: 640px) {
+  .quiz-layout {
+    flex-direction: column;
+  }
+
+  .quiz-sidebar {
+    width: 100%;
+  }
+}
+
+/* Added in step 6: small gaps left by the admin table/form styles. */
+.admin-empty {
+  color: var(--color-text-muted, #666);
+  font-style: italic;
+}
+
+.field-checkbox {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.field-checkbox input {
+  width: auto;
+}
+
+/* Added for site-wide navigation pass: breadcrumbs, badges, home page,
+   question-authoring list, and destructive actions. */
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+  margin-bottom: 12px;
+}
+
+.breadcrumb a {
+  color: var(--color-text-muted);
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  color: var(--color-primary-600);
+  text-decoration: underline;
+}
+
+.breadcrumb .breadcrumb-current {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.admin-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.admin-page-header h1 {
+  margin: 0;
+}
+
+.admin-page-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge-published {
+  background: var(--color-success-50);
+  color: var(--color-success-700);
+}
+
+.badge-draft {
+  background: var(--color-gray-100);
+  color: var(--color-text-muted);
+}
+
+.badge-paused {
+  background: var(--color-error-50, #fef2f2);
+  color: var(--color-error-700, #b91c1c);
+}
+
+/* A listed-but-not-attemptable quiz on the public home page: still fully
+   visible (title, subject, duration, status badge) but visually inert —
+   no hover affordance, no pointer cursor — since it isn't a link. */
+.quiz-grid-card-locked {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.quiz-grid-card-locked:hover {
+  border-color: var(--color-border);
+}
+
+.quiz-grid-card-locked .quiz-grid-card-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.btn-sm {
+  padding: 2px 10px;
+  font-size: 0.8125rem;
+}
+
+.pause-toggle-disabled {
+  color: var(--color-text-muted);
+}
+
+.btn-danger {
+  background: var(--color-error-600);
+  color: #fff;
+  border: 1px solid var(--color-error-700);
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: var(--color-error-700);
+}
+
+.btn-link-danger {
+  background: none;
+  border: none;
+  color: var(--color-error-600);
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+  font-size: 0.875rem;
+}
+
+.btn-link-danger:hover {
+  text-decoration: underline;
+}
+
+.admin-nav-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.admin-nav-logout {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+/* Public home page */
+
+.home-hero {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 64px 24px 32px;
+  text-align: center;
+}
+
+.home-hero h1 {
+  font-family: var(--font-display);
+}
+
+.home-hero p {
+  color: var(--color-text-muted);
+}
+
+.quiz-grid {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 24px 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.quiz-grid-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s;
+}
+
+.quiz-grid-card:hover {
+  border-color: var(--color-primary-500);
+}
+
+.quiz-grid-card-title {
+  font-weight: 600;
+}
+
+.quiz-grid-card-subject {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+}
+
+.quiz-grid-card-meta {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.home-footer-link {
+  display: block;
+  text-align: center;
+  padding: 24px;
+  font-size: 0.8125rem;
+}
+
+.home-footer-link a {
+  color: var(--color-text-muted);
+}
+
+/* Question-authoring list */
+
+.question-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.question-list-item {
+  padding: 14px 16px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.question-list-item-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.question-list-item-text {
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+
+.question-list-options {
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.question-list-options .is-correct {
+  color: var(--color-success-700);
+  font-weight: 600;
+}
+
+.question-list-item-actions {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.question-list-item-actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.8125rem;
+  padding: 0;
+  color: var(--color-primary-600);
+}
+
+.question-form-card {
+  padding: 16px 20px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  margin-bottom: 16px;
+}
+
+.question-form-card h2 {
+  margin-top: 0;
+  font-size: 1rem;
+}
+
+.question-form-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.question-form-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+@media (max-width: 640px) {
+  .question-form-options {
+    grid-template-columns: 1fr;
+  }
+}
