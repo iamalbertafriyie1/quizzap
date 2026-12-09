@@ -15,41 +15,47 @@ export default function QuizTable({ quizzes }: QuizTableProps) {
   }
 
   return (
-    <table className="admin-table">
-      <thead>
-        <tr>
-          <th>Title</th>
-          <th>Subject</th>
-          <th>Status</th>
-          <th>Live control</th>
-          <th></th>
-        </tr>
-      </thead>
-      <tbody>
-        {quizzes.map((q) => (
-          <tr key={q.$id}>
-            <td>
-              <Link href={`/admin/quizzes/${q.$id}`}>{q.title}</Link>
-            </td>
-            <td>{q.subject}</td>
-            <td>
-              <AvailabilityBadge quiz={q} />
-            </td>
-            <td>
-              <PauseToggleButton
-                quizId={q.$id}
-                isPublished={q.is_published}
-                isPaused={q.is_paused}
-              />
-            </td>
-            <td>
-              <Link href={`/admin/quizzes/${q.$id}/questions`}>Questions</Link>
-              {" · "}
-              <Link href={`/admin/quizzes/${q.$id}/attempts`}>Attempts</Link>
-            </td>
+    <div className="admin-table-scroll">
+      <table className="admin-table">
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Subject</th>
+            <th>Status</th>
+            <th>Live control</th>
+            <th></th>
           </tr>
-        ))}
-      </tbody>
-    </table>
+        </thead>
+        <tbody>
+          {quizzes.map((q) => (
+            <tr key={q.$id}>
+              <td>
+                <Link href={`/admin/quizzes/${q.$id}`}>{q.title}</Link>
+              </td>
+              <td>{q.subject}</td>
+              <td>
+                <AvailabilityBadge quiz={q} />
+              </td>
+              <td>
+                <PauseToggleButton
+                  quizId={q.$id}
+                  isPublished={q.is_published}
+                  isPaused={q.is_paused}
+                />
+              </td>
+              <td>
+                <Link href={`/admin/quizzes/${q.$id}/questions`}>
+                  Questions
+                </Link>
+                {" · "}
+                <Link href={`/admin/quizzes/${q.$id}/attempts`}>
+                  Attempts
+                </Link>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
   );
 }

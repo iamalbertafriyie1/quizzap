@@ -44,33 +44,47 @@ export default function AdminLoginPage() {
   };
 
   return (
-    <form onSubmit={handleSubmit}>
-      <h1>Admin login</h1>
-      {error && <p role="alert">{error}</p>}
-      <label>
-        Email
-        <input
-          type="email"
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
-          required
-        />
-      </label>
-      <label>
-        Password
-        <input
-          type="password"
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-          required
-        />
-      </label>
-      <button type="submit" disabled={submitting}>
-        {submitting ? "Logging in…" : "Log in"}
-      </button>
-      <p className="home-footer-link">
-        <Link href="/">← Back to home</Link>
-      </p>
-    </form>
+    <div className="page-centered">
+      <div className="container" style={{ maxWidth: 360 }}>
+        <form onSubmit={handleSubmit} className="card">
+          <h1>Admin login</h1>
+          {error && (
+            <p role="alert" style={{ color: "var(--color-error-600)" }}>
+              {error}
+            </p>
+          )}
+          <label className="field">
+            Email
+            <input
+              type="email"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              required
+              autoComplete="username"
+            />
+          </label>
+          <label className="field">
+            Password
+            <input
+              type="password"
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+              required
+              autoComplete="current-password"
+            />
+          </label>
+          <button
+            type="submit"
+            className="btn btn-primary btn-block"
+            disabled={submitting}
+          >
+            {submitting ? "Logging in…" : "Log in"}
+          </button>
+          <p className="home-footer-link">
+            <Link href="/">← Back to home</Link>
+          </p>
+        </form>
+      </div>
+    </div>
   );
 }

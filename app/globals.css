@@ -223,7 +223,7 @@ a {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 48px 24px;
+  padding: 24px 16px;
 }
 
 .page-centered {
@@ -232,7 +232,7 @@ a {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 24px;
+  padding: 16px;
   text-align: center;
 }
 
@@ -246,7 +246,21 @@ a {
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
-  padding: 32px;
+  padding: 20px;
+}
+
+@media (min-width: 640px) {
+  .page {
+    padding: 48px 24px;
+  }
+
+  .page-centered {
+    padding: 24px;
+  }
+
+  .card {
+    padding: 32px;
+  }
 }
 
 .terms-ack {
@@ -557,8 +571,9 @@ a {
 .admin-nav {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 4px;
-  padding: 14px 24px;
+  padding: 12px 16px;
   background: var(--color-surface);
   border-bottom: 1px solid var(--color-border);
 }
@@ -583,11 +598,28 @@ a {
 
 .admin-main {
   flex: 1;
-  padding: 24px;
+  padding: 16px;
+}
+
+@media (min-width: 640px) {
+  .admin-main {
+    padding: 24px;
+  }
+}
+
+/* Lets a wide table (more columns than a phone screen can fit) scroll
+   horizontally inside its own box instead of forcing the whole page to
+   scroll sideways or squashing columns unreadably. */
+.admin-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: var(--radius-md);
 }
 
 .admin-table {
   width: 100%;
+  min-width: 560px;
   border-collapse: collapse;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
@@ -720,7 +752,8 @@ a {
 
 .admin-page-header {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
   justify-content: space-between;
   gap: 12px;
   margin-bottom: 16px;
@@ -830,8 +863,14 @@ a {
 .home-hero {
   max-width: 720px;
   margin: 0 auto;
-  padding: 64px 24px 32px;
+  padding: 32px 16px 24px;
   text-align: center;
+}
+
+@media (min-width: 640px) {
+  .home-hero {
+    padding: 64px 24px 32px;
+  }
 }
 
 .home-hero h1 {
@@ -853,10 +892,11 @@ a {
 
 .quiz-grid-card {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  padding: 16px 20px;
+  gap: 8px 12px;
+  padding: 14px 16px;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
