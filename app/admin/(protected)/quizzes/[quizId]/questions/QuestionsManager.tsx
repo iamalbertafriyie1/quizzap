@@ -82,7 +82,8 @@ export default function QuestionsManager({
       }
 
       setImportMessage(
-        `Imported ${data.imported} of ${data.requested} question(s).`
+        `Imported ${data.imported} of ${data.requested} question(s).` +
+          (data.skipped ? ` ${data.skipped} skipped (invalid).` : "")
       );
 
       // The import route only returns counts, so refetch the full list to
@@ -110,8 +111,9 @@ export default function QuestionsManager({
         <h2>Bulk import</h2>
         <p className="admin-empty">
           Upload a JSON file of legacy-format questions ({"{"}question,
-          options: {"{"}A,B,C,D{"}"}, correct, explanation{"}"}) to append
-          them to this quiz.
+          options: {"{"}A,B,C,D,E{"}"}, correct, explanation, source{"}"}) to
+          append them to this quiz. D, E and source are optional — a bank
+          can mix 4- and 5-option questions.
         </p>
         {importError && <p role="alert">{importError}</p>}
         {importMessage && <p className="admin-empty">{importMessage}</p>}
@@ -141,6 +143,12 @@ export default function QuestionsManager({
               <div className="question-list-item-head">
                 <p className="question-list-item-text">
                   {i + 1}. {q.question_text}
+                  {q.source && (
+                    <span className="question-list-item-source">
+                      {" "}
+                      [{q.source}]
+                    </span>
+                  )}
                 </p>
                 <div className="question-list-item-actions">
                   <button type="button" onClick={() => setEditingId(q.$id)}>
@@ -157,21 +165,29 @@ export default function QuestionsManager({
                 </div>
               </div>
               <ol className="question-list-options" type="A">
-                {(["A", "B", "C", "D"] as const).map((key) => {
-                  const text = {
-                    A: q.option_a,
-                    B: q.option_b,
-                    C: q.option_c,
-                    D: q.option_d,
-                  }[key];
-                  const isCorrect = q.correct_option === key;
-                  return (
-                    <li key={key} className={isCorrect ? "is-correct" : ""}>
-                      {text}
-                      {isCorrect ? " ✓" : ""}
-                    </li>
-                  );
-                })}
+                {(["A", "B", "C", "D", "E"] as const)
+                  .map((key) => ({
+                    key,
+                    text: {
+                      A: q.option_a,
+                      B: q.option_b,
+                      C: q.option_c,
+                      D: q.option_d,
+                      E: q.option_e,
+                    }[key],
+                  }))
+                  // D/E are optional — only render a letter that actually
+                  // has text, so 4-option questions don't show a blank "D".
+                  .filter(({ text }) => !!text)
+                  .map(({ key, text }) => {
+                    const isCorrect = q.correct_option === key;
+                    return (
+                      <li key={key} className={isCorrect ? "is-correct" : ""}>
+                        {text}
+                        {isCorrect ? " ✓" : ""}
+                      </li>
+                    );
+                  })}
               </ol>
             </div>
           ))}

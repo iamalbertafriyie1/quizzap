@@ -47,11 +47,7 @@ async function wipeAttempts(db: Databases) {
   while (true) {
     const queries = [Query.limit(100)];
     if (DRY_RUN && cursor) queries.push(Query.cursorAfter(cursor));
-    const page = await db.listDocuments(
-      DATABASE_ID,
-      ATTEMPTS_COLLECTION,
-      queries,
-    );
+    const page = await db.listDocuments(DATABASE_ID, ATTEMPTS_COLLECTION, queries);
 
     if (page.documents.length === 0) break;
 
@@ -87,8 +83,8 @@ async function wipeAttempts(db: Databases) {
 async function wipeAdmins(users: Users) {
   console.log("\n--- Admin users ---");
   const page = await users.list([Query.limit(100)]);
-  const admins = page.users.filter(
-    (u) => Array.isArray(u.labels) && u.labels.includes("admin"),
+  const admins = page.users.filter((u) =>
+    Array.isArray(u.labels) && u.labels.includes("admin"),
   );
 
   if (admins.length === 0) {

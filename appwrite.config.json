@@ -270,7 +270,16 @@
                 {
                     "key": "option_d",
                     "type": "string",
-                    "required": true,
+                    "required": false,
+                    "array": false,
+                    "size": 500,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "option_e",
+                    "type": "string",
+                    "required": false,
                     "array": false,
                     "size": 500,
                     "default": null,
@@ -287,7 +296,8 @@
                         "A",
                         "B",
                         "C",
-                        "D"
+                        "D",
+                        "E"
                     ]
                 },
                 {
@@ -296,6 +306,15 @@
                     "required": false,
                     "array": false,
                     "size": 1000,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "source",
+                    "type": "string",
+                    "required": false,
+                    "array": false,
+                    "size": 50,
                     "default": null,
                     "encrypt": false
                 },
