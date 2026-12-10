@@ -10,8 +10,9 @@ import { DATABASE_ID, COLLECTIONS } from "../lib/appwrite/collections";
 
 interface LegacyQuestion {
   question: string;
-  options: { A: string; B: string; C: string; D: string };
-  correct: "A" | "B" | "C" | "D";
+  // D and E are optional: a bank can mix 4- and 5-option questions.
+  options: { A: string; B: string; C: string; D?: string; E?: string };
+  correct: "A" | "B" | "C" | "D" | "E";
   explanation?: string;
 }
 
@@ -29,7 +30,7 @@ async function main() {
 
   if (!quizId || !file) {
     console.error(
-      "Usage: ts-node scripts/import-questions.ts --quiz-id=<id> --file=<path>"
+      "Usage: ts-node scripts/import-questions.ts --quiz-id=<id> --file=<path>",
     );
     process.exit(1);
   }
@@ -41,17 +42,23 @@ async function main() {
 
   let imported = 0;
   for (const [index, q] of legacyQuestions.entries()) {
-    await databases.createDocument(DATABASE_ID, COLLECTIONS.questions, "unique()", {
-      quiz_id: quizId,
-      question_text: q.question,
-      option_a: q.options.A,
-      option_b: q.options.B,
-      option_c: q.options.C,
-      option_d: q.options.D,
-      correct_option: q.correct,
-      explanation: q.explanation ?? "",
-      order: index + 1,
-    });
+    await databases.createDocument(
+      DATABASE_ID,
+      COLLECTIONS.questions,
+      "unique()",
+      {
+        quiz_id: quizId,
+        question_text: q.question,
+        option_a: q.options.A,
+        option_b: q.options.B,
+        option_c: q.options.C,
+        option_d: q.options.D,
+        option_e: q.options.E,
+        correct_option: q.correct,
+        explanation: q.explanation ?? "",
+        order: index + 1,
+      },
+    );
     imported += 1;
   }
 

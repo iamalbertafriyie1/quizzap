@@ -1,16 +1,21 @@
 // POST — accepts existing parsed JSON question banks (Gerontology/
-// Gynaecology format: question, options.A-D, correct, explanation) and
-// bulk-creates questions documents for a given quiz. Programmatic
-// counterpart to scripts/import-questions.ts.
+// Gynaecology/etc format: question, options.A-D (E optional), correct,
+// explanation) and bulk-creates questions documents for a given quiz.
+// Programmatic counterpart to scripts/import-questions.ts and
+// scripts/seed-quiz.ts.
 
 import { NextResponse } from "next/server";
 import { requireAdmin } from "@/lib/auth";
-import { createQuestion, getQuestionsForQuiz } from "@/lib/appwrite/collections";
+import {
+  createQuestion,
+  getQuestionsForQuiz,
+} from "@/lib/appwrite/collections";
 
 interface LegacyQuestion {
   question: string;
-  options: { A: string; B: string; C: string; D: string };
-  correct: "A" | "B" | "C" | "D";
+  // D and E are optional: a bank can mix 4- and 5-option questions.
+  options: { A: string; B: string; C: string; D?: string; E?: string };
+  correct: "A" | "B" | "C" | "D" | "E";
   explanation?: string;
 }
 
@@ -18,7 +23,13 @@ function isLegacyQuestion(q: unknown): q is LegacyQuestion {
   if (typeof q !== "object" || q === null) return false;
   const r = q as Record<string, unknown>;
   if (typeof r.question !== "string") return false;
-  if (r.correct !== "A" && r.correct !== "B" && r.correct !== "C" && r.correct !== "D") {
+  if (
+    r.correct !== "A" &&
+    r.correct !== "B" &&
+    r.correct !== "C" &&
+    r.correct !== "D" &&
+    r.correct !== "E"
+  ) {
     return false;
   }
   const opts = r.options as Record<string, unknown> | undefined;
@@ -27,7 +38,8 @@ function isLegacyQuestion(q: unknown): q is LegacyQuestion {
     typeof opts.A === "string" &&
     typeof opts.B === "string" &&
     typeof opts.C === "string" &&
-    typeof opts.D === "string"
+    (opts.D === undefined || typeof opts.D === "string") &&
+    (opts.E === undefined || typeof opts.E === "string")
   );
 }
 
@@ -49,8 +61,12 @@ export async function POST(request: Request) {
   const valid = body.questions.filter(isLegacyQuestion);
   if (valid.length === 0) {
     return NextResponse.json(
-      { imported: 0, requested: body.questions.length, error: "No valid questions in payload" },
-      { status: 400 }
+      {
+        imported: 0,
+        requested: body.questions.length,
+        error: "No valid questions in payload",
+      },
+      { status: 400 },
     );
   }
 
@@ -69,6 +85,7 @@ export async function POST(request: Request) {
       option_b: q.options.B,
       option_c: q.options.C,
       option_d: q.options.D,
+      option_e: q.options.E,
       correct_option: q.correct,
       explanation: q.explanation,
       order: nextOrder++,

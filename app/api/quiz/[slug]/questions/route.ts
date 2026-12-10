@@ -13,6 +13,13 @@ import {
   QUIZ_AVAILABILITY_STUDENT_MESSAGE,
 } from "@/lib/quizAvailability";
 
+// Without this, Next.js treats this handler as static (it reads no
+// cookies/headers/search params) and caches its JSON response at build
+// time — so edits to question documents (e.g. adding option_e to an
+// existing question) never reach the browser until the next deploy.
+// Same reasoning as the force-dynamic on app/quiz/[slug]/page.tsx.
+export const dynamic = "force-dynamic";
+
 export async function GET(
   _request: Request,
   { params }: { params: Promise<{ slug: string }> },

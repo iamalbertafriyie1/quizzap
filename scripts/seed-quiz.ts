@@ -36,8 +36,9 @@ import {
 
 interface LegacyQuestion {
   question: string;
-  options: { A: string; B: string; C: string; D: string };
-  correct: "A" | "B" | "C" | "D";
+  // D and E are optional: a bank can mix 4- and 5-option questions.
+  options: { A: string; B: string; C: string; D?: string; E?: string };
+  correct: "A" | "B" | "C" | "D" | "E";
   explanation?: string;
 }
 
@@ -62,14 +63,15 @@ function isLegacyQuestion(q: unknown): q is LegacyQuestion {
   if (typeof q !== "object" || q === null) return false;
   const r = q as Record<string, unknown>;
   if (typeof r.question !== "string") return false;
-  if (!["A", "B", "C", "D"].includes(r.correct as string)) return false;
+  if (!["A", "B", "C", "D", "E"].includes(r.correct as string)) return false;
   const opts = r.options as Record<string, unknown> | undefined;
   return (
     !!opts &&
     typeof opts.A === "string" &&
     typeof opts.B === "string" &&
     typeof opts.C === "string" &&
-    typeof opts.D === "string"
+    (opts.D === undefined || typeof opts.D === "string") &&
+    (opts.E === undefined || typeof opts.E === "string")
   );
 }
 
@@ -128,6 +130,7 @@ async function main() {
       option_b: q.options.B,
       option_c: q.options.C,
       option_d: q.options.D,
+      option_e: q.options.E,
       correct_option: q.correct,
       explanation: q.explanation ?? "",
       order: nextOrder++,

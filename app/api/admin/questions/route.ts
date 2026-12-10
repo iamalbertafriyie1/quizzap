@@ -38,9 +38,9 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 
-  const body = (await request.json().catch(() => null)) as
-    | Partial<CreateQuestionInput>
-    | null;
+  const body = (await request
+    .json()
+    .catch(() => null)) as Partial<CreateQuestionInput> | null;
 
   if (
     !body ||
@@ -49,11 +49,13 @@ export async function POST(request: Request) {
     typeof body.option_a !== "string" ||
     typeof body.option_b !== "string" ||
     typeof body.option_c !== "string" ||
-    typeof body.option_d !== "string" ||
+    (body.option_d !== undefined && typeof body.option_d !== "string") ||
+    (body.option_e !== undefined && typeof body.option_e !== "string") ||
     (body.correct_option !== "A" &&
       body.correct_option !== "B" &&
       body.correct_option !== "C" &&
-      body.correct_option !== "D") ||
+      body.correct_option !== "D" &&
+      body.correct_option !== "E") ||
     typeof body.order !== "number"
   ) {
     return NextResponse.json({ error: "Invalid payload" }, { status: 400 });
@@ -66,6 +68,7 @@ export async function POST(request: Request) {
     option_b: body.option_b,
     option_c: body.option_c,
     option_d: body.option_d,
+    option_e: body.option_e,
     correct_option: body.correct_option,
     explanation: body.explanation,
     order: body.order,

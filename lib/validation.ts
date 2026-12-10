@@ -13,18 +13,24 @@ export function isNonEmptyName(name: string): boolean {
 
 export function isValidOptionArray(
   answers: unknown,
-  expectedLength: number
+  expectedLength: number,
 ): answers is (OptionKey | null)[] {
   if (!Array.isArray(answers) || answers.length !== expectedLength) {
     return false;
   }
   return answers.every(
-    (a) => a === null || a === "A" || a === "B" || a === "C" || a === "D"
+    (a) =>
+      a === null ||
+      a === "A" ||
+      a === "B" ||
+      a === "C" ||
+      a === "D" ||
+      a === "E",
   );
 }
 
 export function validateSubmitAttemptPayload(
-  body: unknown
+  body: unknown,
 ): body is SubmitAttemptPayload {
   if (typeof body !== "object" || body === null) return false;
   const b = body as Record<string, unknown>;

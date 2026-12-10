@@ -66,13 +66,6 @@
             "specification": "s-0.5vcpu-512mb"
         }
     ],
-    "teams": [
-        {
-            "$id": "admin",
-            "name": "admin",
-            "prefs": {}
-        }
-    ],
     "tablesDB": [
         {
             "$id": "main",
@@ -470,6 +463,13 @@
                     "format": ""
                 }
             ]
+        }
+    ],
+    "teams": [
+        {
+            "$id": "admin",
+            "name": "admin",
+            "prefs": {}
         }
     ]
 }
