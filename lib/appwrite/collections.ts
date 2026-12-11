@@ -55,11 +55,23 @@ function asAttemptDoc(doc: Record<string, unknown>): Attempt {
   return { ...doc } as unknown as Attempt;
 }
 
+const OPTION_KEYS: OptionKey[] = ["A", "B", "C", "D", "E"];
+
 function stripToPublic(q: Question): QuestionPublic {
   const { correct_option, explanation, ...rest } = q;
   void correct_option;
   void explanation;
-  return rest;
+  // No per-attempt shuffling is implemented anywhere in the app (see the
+  // comment on QuestionPublic in types/index.ts) — option_order is simply
+  // the natural order of whichever option letters are actually present on
+  // this question (a question may have 4 or 5 options).
+  const option_order = OPTION_KEYS.filter((key) => {
+    const value = (q as unknown as Record<string, unknown>)[
+      `option_${key.toLowerCase()}`
+    ];
+    return typeof value === "string" && value.length > 0;
+  });
+  return { ...rest, option_order };
 }
 
 // ---------------------------------------------------------------------------

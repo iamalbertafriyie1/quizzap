@@ -56,12 +56,11 @@ export interface Attempt {
   quiz_id: string;
   student_name: string;
   student_email: string;
-  // Keyed by question $id rather than positional index. Positional
-  // indexing would silently misalign once questions are served in a
-  // per-attempt shuffled order (see getPublicQuestionsForQuiz) — keying by
-  // id lets the server match each answer to the right question regardless
-  // of what order the student saw them in.
-  answers: Record<string, OptionKey | null>;
+  // Positional, 1:1 with the quiz's questions in `order` — no per-attempt
+  // shuffling is implemented (see the note on QuestionPublic above), so the
+  // client sends answers in that same fixed order and scoreAttempt() reads
+  // them by index.
+  answers: (OptionKey | null)[];
   score: number;
   total: number;
   percentage: number;
@@ -77,11 +76,6 @@ export interface Attempt {
 }
 
 export interface MissedQuestion {
-  // Lets the client re-find this question in its own (shuffled) fetched
-  // list and translate your_answer/correct_answer from their real,
-  // canonical letters into the display position label (A, B, C...) this
-  // particular student actually saw on screen — see ResultsScreen.tsx.
-  question_id: string;
   question_text: string;
   your_answer: OptionKey | null;
   correct_answer: OptionKey;
@@ -100,8 +94,8 @@ export interface SubmitAttemptPayload {
   quiz_id: string;
   student_name: string;
   student_email: string;
-  // Keyed by question $id — see the note on Attempt.answers above.
-  answers: Record<string, OptionKey | null>;
+  // Positional — see the note on Attempt.answers above.
+  answers: (OptionKey | null)[];
   started_at: string;
   timed_out: boolean;
   tab_switches: number;
