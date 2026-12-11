@@ -59,7 +59,12 @@ const PAGE_SIZE = 10;
 interface StoredProgress {
   studentName: string;
   studentEmail: string;
-  questions: QuestionPublic[];
+  // Deliberately NOT persisted/restored here — question content is always
+  // re-fetched live on restore (see the restore effect below) so a stale
+  // snapshot can never silently serve an old version of the question bank.
+  // Kept optional so older sessionStorage entries written before this
+  // change (which do include it) still parse without failing validation.
+  questions?: QuestionPublic[];
   answers: Record<string, OptionKey | null>;
   startedAt: string;
   currentIndex: number;
@@ -83,18 +88,18 @@ function loadProgress(quizId: string): StoredProgress | null {
       typeof parsed.studentName !== "string" ||
       typeof parsed.studentEmail !== "string" ||
       typeof parsed.startedAt !== "string" ||
-      !Array.isArray(parsed.questions) ||
-      parsed.questions.length === 0 ||
       typeof parsed.answers !== "object" ||
       parsed.answers === null
     ) {
       return null;
     }
+    // Note: parsed.questions is intentionally not validated or returned —
+    // see the StoredProgress comment above. Older entries may still have
+    // it on disk; it's just ignored here.
 
     return {
       studentName: parsed.studentName,
       studentEmail: parsed.studentEmail,
-      questions: parsed.questions,
       answers: parsed.answers as Record<string, OptionKey | null>,
       startedAt: parsed.startedAt,
       currentIndex:
@@ -167,12 +172,45 @@ export default function QuizFlow({ quiz, availability }: QuizFlowProps) {
     if (saved) {
       setStudentName(saved.studentName);
       setStudentEmail(saved.studentEmail);
-      setQuestions(saved.questions);
       setAnswers(saved.answers);
       setStartedAt(saved.startedAt);
       setCurrentIndex(saved.currentIndex);
       setTabSwitches(saved.tabSwitches);
-      setPhase("quiz");
+
+      // Deliberately NOT trusting saved.questions here. A sessionStorage
+      // snapshot can be arbitrarily old — if a question bank was edited
+      // (an option added, text corrected, a question re-ordered) after this
+      // snapshot was written, resuming from it would silently show the
+      // stale version for the rest of the attempt, with no way to tell.
+      // Answers are keyed by question $id (not array position), so
+      // re-fetching live questions here and keeping the saved answers is
+      // safe even if order or content changed since the snapshot was made.
+      setPhase("loading");
+      fetch(`/api/quiz/${quiz.slug}/questions`)
+        .then(async (res) => {
+          if (!res.ok) {
+            const body = await res.json().catch(() => null);
+            setErrorMessage(
+              body?.error ?? "Couldn't reload the quiz. Please try again.",
+            );
+            setPhase("error");
+            return;
+          }
+          const data: { questions: QuestionPublic[] } = await res.json();
+          if (!data.questions || data.questions.length === 0) {
+            setErrorMessage("This quiz has no questions yet.");
+            setPhase("error");
+            return;
+          }
+          setQuestions(data.questions);
+          setPhase("quiz");
+        })
+        .catch(() => {
+          setErrorMessage(
+            "Couldn't reload the quiz. Check your connection and try again.",
+          );
+          setPhase("error");
+        });
     } else if (availability !== "open") {
       // No in-progress attempt to resume, and the admin hasn't opened this
       // quiz (or has paused it) — don't let a student click through terms
@@ -196,7 +234,7 @@ export default function QuizFlow({ quiz, availability }: QuizFlowProps) {
     saveProgress(quiz.$id, {
       studentName,
       studentEmail,
-      questions,
+      // questions deliberately omitted — see StoredProgress comment.
       answers,
       startedAt,
       currentIndex,
@@ -207,7 +245,6 @@ export default function QuizFlow({ quiz, availability }: QuizFlowProps) {
     quiz.$id,
     studentName,
     studentEmail,
-    questions,
     answers,
     startedAt,
     currentIndex,
