@@ -1,3 +1,4 @@
+// app/quiz/[slug]/components/ResultsScreen.tsx
 // Renders score, percentage, and the missed-question breakdown — using
 // only the data returned from /api/submit-attempt, never anything
 // computed client-side, per the trust model in the decisions doc.
@@ -31,12 +32,32 @@ export default function ResultsScreen({ result }: ResultsScreenProps) {
             </span>
           </p>
         )}
-        <h3>Missed questions</h3>
+        <h3>Question review</h3>
         <ul className="missed-list">
-          {result.missed.map((m, i) => (
-            <li key={i} className="missed-item">
-              <p>{m.question_text}</p>
-              <p className="your-answer">Your answer: {m.your_answer ?? "—"}</p>
+          {result.review.map((m, i) => (
+            <li
+              key={i}
+              className={
+                m.is_correct ? "missed-item missed-item-correct" : "missed-item"
+              }
+            >
+              <p>
+                <span
+                  className={
+                    m.is_correct
+                      ? "review-badge review-badge-correct"
+                      : "review-badge"
+                  }
+                >
+                  {m.is_correct ? "Correct" : "Incorrect"}
+                </span>{" "}
+                {m.question_text}
+              </p>
+              {!m.is_correct && (
+                <p className="your-answer">
+                  Your answer: {m.your_answer ?? "—"}
+                </p>
+              )}
               <p className="correct-answer">
                 Correct answer: {m.correct_answer}
               </p>

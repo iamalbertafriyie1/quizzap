@@ -1,3 +1,4 @@
+// lib/scoring.ts
 // Pure scoring logic, kept separate from the API route so it can be
 // unit-tested without mocking an HTTP request. See docs/quiz-platform-db-schema.md
 // section "Server-side scoring logic" for the reference algorithm.
@@ -24,20 +25,21 @@ export function scoreAttempt(input: ScoreInput): ScoringResult {
   } = input;
 
   let score = 0;
-  const missed: ScoringResult["missed"] = [];
+  // Every question gets a row — correct ones included — so the student can
+  // see why the right answer is right, not just where they went wrong.
+  const review: ScoringResult["review"] = [];
 
   questions.forEach((q, i) => {
     const given = answers[i] ?? null;
-    if (given === q.correct_option) {
-      score += 1;
-    } else {
-      missed.push({
-        question_text: q.question_text,
-        your_answer: given,
-        correct_answer: q.correct_option,
-        explanation: q.explanation,
-      });
-    }
+    const is_correct = given === q.correct_option;
+    if (is_correct) score += 1;
+    review.push({
+      question_text: q.question_text,
+      your_answer: given,
+      correct_answer: q.correct_option,
+      is_correct,
+      explanation: q.explanation,
+    });
   });
 
   const total = questions.length;
@@ -47,5 +49,5 @@ export function scoreAttempt(input: ScoreInput): ScoringResult {
     (finishedAt.getTime() - startedAt.getTime()) / (1000 * 60);
   const timed_out = elapsedMinutes > durationMinutes + gracePeriodMinutes;
 
-  return { score, total, percentage, timed_out, missed };
+  return { score, total, percentage, timed_out, review };
 }

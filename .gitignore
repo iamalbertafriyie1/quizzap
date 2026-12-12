@@ -41,3 +41,13 @@ pnpm-debug.log*
 /test-results/
 /playwright-report/
 /playwright/.cache/
+
+appwrite.config.local.json
+*.zip
+check-q1.js
+diff-config.js
+find-dupes.js
+response.json
+data/
+reference-docs/
+practice-sets/

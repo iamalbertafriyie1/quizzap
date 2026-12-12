@@ -1,3 +1,4 @@
+// types/index.ts
 // Shared TypeScript types mirroring the Appwrite schema in
 // docs/quiz-platform-db-schema.md. Keep these in sync with any schema change.
 
@@ -75,10 +76,14 @@ export interface Attempt {
   finished_at: string;
 }
 
-export interface MissedQuestion {
+// One row per question, in quiz order — covers both correct and incorrect
+// answers (not just misses), so the results screen can show the reasoning
+// behind every question, not only the ones the student got wrong.
+export interface ReviewedQuestion {
   question_text: string;
   your_answer: OptionKey | null;
   correct_answer: OptionKey;
+  is_correct: boolean;
   explanation?: string;
 }
 
@@ -87,7 +92,9 @@ export interface ScoringResult {
   total: number;
   percentage: number;
   timed_out: boolean;
-  missed: MissedQuestion[];
+  // Full per-question breakdown, correct and incorrect alike. Replaces the
+  // old `missed`-only array — see ReviewedQuestion.
+  review: ReviewedQuestion[];
 }
 
 export interface SubmitAttemptPayload {
