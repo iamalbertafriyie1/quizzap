@@ -156,6 +156,26 @@ export default function QuizFlow({ quiz, availability }: QuizFlowProps) {
   // id, since JumpGrid and prev/next both work off position.
   const [currentIndex, setCurrentIndex] = useState(0);
 
+  // Whenever the student lands on a new question — via Next/Previous (which
+  // moves currentIndex to the new page's first question) or via JumpGrid
+  // (which can target any question on any page) — bring that question's
+  // card into view. Without this, the browser keeps whatever scroll
+  // position it had on the previous page, which on a 10-question page can
+  // leave the student looking at question 10 right after clicking Next, or
+  // staring at the wrong card after a JumpGrid click lands on a new page.
+  // "auto" (not "smooth") on page turns so it reads as a fresh screen, not
+  // an animated scroll the student has to wait out.
+  useEffect(() => {
+    const card = document.getElementById(`question-${currentIndex}`);
+    if (card) {
+      card.scrollIntoView({ behavior: "auto", block: "start" });
+    } else {
+      // Fallback: if the card isn't found for any reason, at least don't
+      // leave the student stranded mid-page.
+      window.scrollTo({ top: 0, behavior: "auto" });
+    }
+  }, [currentIndex]);
+
   // Counts how many times this tab lost focus/visibility once the quiz
   // phase started — see the useEffect below. A signal for the admin, never
   // used client-side to block or auto-fail anything.
@@ -458,8 +478,7 @@ export default function QuizFlow({ quiz, availability }: QuizFlowProps) {
           />
           <div className="quiz-sidebar">
             <p className="quiz-meta">
-              {quiz.title}: {answeredIndexes.length}/{questions.length}{" "}
-              answered
+              {quiz.title}: {answeredIndexes.length}/{questions.length} answered
             </p>
             <p className="quiz-meta quiz-meta-page">
               Page {currentPage + 1} of {totalPages}
@@ -482,7 +501,11 @@ export default function QuizFlow({ quiz, availability }: QuizFlowProps) {
 
           <div className="quiz-main">
             {pageQuestions.map((question, i) => (
-              <div className="quiz-page-question" key={question.$id}>
+              <div
+                className="quiz-page-question"
+                key={question.$id}
+                id={`question-${pageStart + i}`}
+              >
                 <p className="quiz-page-question-number">
                   Question {pageStart + i + 1} of {questions.length}
                 </p>
