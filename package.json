@@ -13,6 +13,7 @@
     "reset-fresh": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/reset-fresh.ts dotenv_config_path=.env.local",
     "verify-quiz": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/verify-quiz-scoring.ts dotenv_config_path=.env.local",
     "diagnose-quiz": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/diagnose-quiz.ts dotenv_config_path=.env.local",
+    "seed-ph": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/seed-quiz.ts --title=\"Public Health\" --subject=\"Public Health\" --slug=\"public-health-120\" --duration=90 --file=data/public-health-questions.json dotenv_config_path=.env.local",
     "clear-attempts": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/clear-attempts.ts dotenv_config_path=.env.local",
     "rename-slug": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/rename-slug.ts dotenv_config_path=.env.local",
     "set-subject": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/set-subject.ts dotenv_config_path=.env.local",
