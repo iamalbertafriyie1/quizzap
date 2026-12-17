@@ -18,7 +18,8 @@
     "rename-slug": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/rename-slug.ts dotenv_config_path=.env.local",
     "set-subject": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/set-subject.ts dotenv_config_path=.env.local",
     "verify-quiz-scroll": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/verify-quiz-scroll.ts dotenv_config_path=.env.local",
-    "clear-questions": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/clear-questions.ts dotenv_config_path=.env.local"
+    "clear-questions": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/clear-questions.ts dotenv_config_path=.env.local",
+    "test-export-results": "cross-env TS_NODE_PROJECT=tsconfig.scripts.json TS_NODE_TRANSPILE_ONLY=true node -r dotenv/config -r ts-node/register scripts/test-export-results.ts dotenv_config_path=.env.local"
   },
   "dependencies": {
     "next": "^16.5.0",

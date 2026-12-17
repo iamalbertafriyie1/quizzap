@@ -552,7 +552,13 @@ export default function QuizFlow({ quiz, availability }: QuizFlowProps) {
         </div>
       )}
 
-      {phase === "results" && result && <ResultsScreen result={result} />}
+      {phase === "results" && result && (
+        <ResultsScreen
+          result={result}
+          quizTitle={quiz.title}
+          quizSlug={quiz.slug}
+        />
+      )}
 
       {phase === "error" && (
         <div className="container">
